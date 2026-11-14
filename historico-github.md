@@ -64,3 +64,81 @@ Além da conta pessoal, esta máquina tem clones de repositórios profissionais 
 - **2024** — continuidade Ipiranga; evolução do `wpp`
 - **2025** — virada para IA/LLM: `hsmart*`, `llmops`, `Irisdb`, `dbmlops`, `DS_example`, `Asset_bundle_adapt`, `V_M`, `hotrag`, `Project_default`, `Describer`, `always-monitoring`
 - **2026** — produção e consolidação: `Moon`, `contrato`, `Info_scrap`, `echo`, `thing`, `Sun`, `dissemination-study`, `LS`, `V`, `bills`, `HISTORY`, `best`, `bbbaaack` + projetos BRF/TOTVS
+
+
+---
+
+## Lista oficial da conta (via API GitHub, 14/11/2026)
+
+**68 repositórios** na conta (15 privados, 53 públicos). 32 têm clone nesta máquina; os demais existem só no GitHub — destaque para a fase de **computação quântica (2021–2023)**: QRNG, Qiskit, Runtime-qiskit, qiskit-env, preparation-nqubits, quantum-state-preparation-vqa, bracket-vqa, SOLID-VQA, VAE-select.
+
+| Repositório | Visibilidade | Linguagem | Criado | Último update | Clone local | Descrição |
+|---|---|---|---|---|---|---|
+| **QRNG** | público | Python | 2018-03 | 2021-09-27 | — |  |
+| **Box1** | público | Python | 2021-06 | 2021-06-26 | — |  |
+| **Box2** | público | Python | 2021-06 | 2021-06-28 | — |  |
+| **D** | público | Jupyter Notebook | 2021-06 | 2021-09-20 | — |  |
+| **Getter** | público | — | 2021-10 | 2021-10-05 | — |  |
+| **SchultzVV** | público | Jupyter Notebook | 2021-10 | 2026-03-04 | — | Config files for my GitHub profile. |
+| **V_test** | público | Python | 2022-03 | 2022-03-30 | — | This repository will keep programs with some test |
+| **Biology** | público | Jupyter Notebook | 2022-03 | 2022-04-05 | — | For the knowledge |
+| **Qiskit** | público | Jupyter Notebook | 2022-05 | 2022-05-12 | — | Caderno de tópicos em física III |
+| **wpp** | público | Python | 2022-05 | 2024-07-16 | ✅ | This is for automate my wallpaper with images obtained from GOES16 at current time.(but 15 or 45 min later, this time were spent in verifying the picture) |
+| **Vis-o** | público | Python | 2022-08 | 2022-08-09 | — |  |
+| **Master** | público | Jupyter Notebook | 2022-09 | 2022-09-21 | — | Mestrado em física |
+| **tutorial** | público | — | 2022-10 | 2022-10-06 | — |  |
+| **Fortran** | público | Jupyter Notebook | 2022-11 | 2023-01-11 | ✅ | Docência orientada. |
+| **Runtime-qiskit** | público | Jupyter Notebook | 2023-02 | 2023-02-24 | — | Start to use runtime program |
+| **quantum-state-preparation-vqa** | público | Jupyter Notebook | 2023-04 | 2023-04-03 | — | Simulating noisy quantum channels via quantum state preparation using variational quantum algorithms |
+| **bracket-vqa** | público | Jupyter Notebook | 2023-04 | 2023-04-03 | — |  |
+| **cardss** | público | Python | 2023-04 | 2023-04-14 | — |  |
+| **preparation-nqubits** | público | Jupyter Notebook | 2023-05 | 2023-05-06 | — |  |
+| **learn-airflow** | público | Python | 2023-05 | 2023-05-15 | — |  |
+| **LearningRegex** | público | Python | 2023-06 | 2023-06-03 | — |  |
+| **Dissertation** | público | Jupyter Notebook | 2023-08 | 2023-08-15 | ✅ |  |
+| **MLOPS** | público | Jupyter Notebook | 2023-09 | 2024-10-06 | ✅ |  |
+| **data_scientist** | público | Jupyter Notebook | 2023-10 | 2025-06-21 | ✅ | Predictions. Time series |
+| **teste-de-visao** | público | Jupyter Notebook | 2023-10 | 2023-10-29 | — | só pelo sucesso! |
+| **SOLID-VQA** | público | Jupyter Notebook | 2023-11 | 2023-11-24 | — | Give SOLID to the dissertation implementations |
+| **Reports** | público | — | 2023-12 | 2023-12-12 | — |  |
+| **qiskit-env** | público | Jupyter Notebook | 2023-12 | 2023-12-14 | — | To set Qiskit env in 12/2023. |
+| **cookie** | público | — | 2024-01 | 2024-01-18 | — |  |
+| **pySpark-tools** | público | Python | 2024-04 | 2024-04-15 | — |  |
+| **toPyspark** | público | — | 2024-06 | 2024-06-27 | — | Esse repositório é um compilado de boas práticas de reescrita de Pandas para Pyspark. |
+| **comparissonCSV** | público | Jupyter Notebook | 2024-09 | 2024-10-03 | ✅ | funções de comparação de  CSV's |
+| **VAE-select** | público | Python | 2025-01 | 2025-01-24 | — |  |
+| **llmops** | público | Jupyter Notebook | 2025-01 | 2025-02-19 | ✅ | O repositório é para aprender, ironicamente, LLMops usando um LLM. |
+| **hsmart** | privado | Python | 2025-03 | 2026-04-17 | ✅ |  |
+| **Project_default** | público | Python | 2025-04 | 2025-05-26 | ✅ | Este é um gerador de projetos que usarão docker-compose.yaml |
+| **HS** | público | — | 2025-04 | 2025-04-07 | ✅ | Head Shot |
+| **Describer** | público | Python | 2025-05 | 2025-05-08 | ✅ | For a left GAN model that i dreamed today |
+| **V_M** | público | Python | 2025-05 | 2026-08-03 | ✅ | . |
+| **hsmart-infra** | privado | Makefile | 2025-06 | 2025-10-10 | ✅ | to orquestrate images and serve |
+| **Irisdb** | público | Python | 2025-07 | 2025-08-21 | ✅ | For the knowledge |
+| **dbmlops** | público | Python | 2025-07 | 2025-07-27 | ✅ |  |
+| **Asset_bundle_adapt** | público | Python | 2025-08 | 2025-08-12 | ✅ |  |
+| **always-monitoring** | privado | Python | 2025-08 | 2026-03-04 | ✅ | The telemetry to observe all tracer |
+| **hotrag** | privado | Python | 2025-08 | 2025-08-26 | ✅ | limitless |
+| **hsmart_pipeline** | privado | Python | 2025-08 | 2025-09-04 | ✅ | The doing part of the plan |
+| **dissemination-study** | público | — | 2026-01 | 2026-01-20 | ✅ |  |
+| **bills** | público | Jupyter Notebook | 2026-02 | 2026-03-28 | ✅ | bilions and bilions and bíílions of bills. |
+| **Info_scrap** | público | Python | 2026-03 | 2026-03-13 | ✅ |  |
+| **ASCE** | público | Python | 2026-03 | 2026-03-11 | — | Autonomous Social Commerce Engine. 🚀 |
+| **Father** | privado | Python | 2026-03 | 2026-03-19 | — |  |
+| **Sun** | privado | Python | 2026-03 | 2026-04-21 | ✅ | O sun |
+| **Professor** | privado | Python | 2026-04 | 2026-04-06 | — |  |
+| **Moon** | privado | Python | 2026-04 | 2026-08-26 | ✅ |  |
+| **aa** | público | — | 2026-04 | 2026-04-10 | — | aa |
+| **def** | privado | — | 2026-04 | 2026-04-24 | — | def |
+| **thing** | público | Python | 2026-04 | 2026-04-18 | ✅ | quantum |
+| **echo** | público | Python | 2026-04 | 2026-04-17 | ✅ |  |
+| **contrato** | privado | Python | 2026-05 | 2026-05-15 | ✅ | contra o ato |
+| **FAPILANGEM** | público | Python | 2026-05 | 2026-05-20 | — | fast api lang graph gemini |
+| **best** | público | Python | 2026-06 | 2026-06-08 | ✅ |  |
+| **V** | privado | Python | 2026-06 | 2026-06-27 | ✅ |  |
+| **LS** | público | Python | 2026-06 | 2026-06-30 | ✅ |  |
+| **mixxx** | público | C++ | 2026-07 | 2026-07-05 | — | Mixxx is Free DJ software that gives you everything you need to perform live mixes. |
+| **bbbaaack** | privado | HTML | 2026-07 | 2026-07-29 | ✅ |  |
+| **HISTORY** | privado | Jupyter Notebook | 2026-07 | 2026-07-14 | ✅ |  |
+| **V__V** | privado | HTML | 2026-07 | 2026-08-10 | — |  |
+| **Doc** | público | Python | 2026-07 | 2026-07-28 | — |  |
