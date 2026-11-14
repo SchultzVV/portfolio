@@ -1,0 +1,220 @@
+library,language,category,files_importing,n_projects,example_projects
+google-generativeai / google-cloud,Python,Generative AI & LLMs,320,17,Desktop/direct_reasoning.py; Documents/direct_reasoning.py; Moon; Music; best state of reasoning; brf
+langsmith,Python,Generative AI & LLMs,101,6,best state of reasoning; brf; brf-seopedro-chat-integration; release_de_segunda; release_de_sexta; release_prd
+qdrant-client,Python,Generative AI & LLMs,60,14,AgentVanna; Desktop/main.py; Downloads/collection_router_combined(1).py; Downloads/collection_router_combined.py; Downloads/voting_reranker_router.py; V_M
+openai,Python,Generative AI & LLMs,57,7,AgenteApi; V_M; brf-seopedro-chat-integration; hsmart; release_de_segunda; release_de_sexta
+sentence-transformers,Python,Generative AI & LLMs,51,13,AgentVanna; Desktop/main.py; Moon; best state of reasoning; brf; brf-seopedro-chat-integration
+langchain-core,Python,Generative AI & LLMs,45,10,V_M; brf; brf-iago-ia-orquestrador; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hotrag
+langchain,Python,Generative AI & LLMs,38,13,AgenteApi; V_M; best state of reasoning; brf; brf-iago-ia-orquestrador; brf-seopedro-chat-integration
+transformers,Python,Generative AI & LLMs,24,8,Describer; Desktop/main.py; echo; hotmart; info_scrap; infra_info_scrap
+langchain-community,Python,Generative AI & LLMs,18,7,V_M; brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline; lang-chain
+langchain-text-splitters,Python,Generative AI & LLMs,12,4,brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline
+ibm-watson,Python,Generative AI & LLMs,10,4,brf; brf-seopedro-chat-integration_old; hsmart-infra; hsmart_pipeline
+langchain-openai,Python,Generative AI & LLMs,10,4,AgenteApi; V_M; brf-iago-ia-orquestrador; v e m backup main
+vanna,Python,Generative AI & LLMs,10,4,AgentVanna; AgenteApi; Vanna-iot; vanna agent bkp
+chromadb,Python,Generative AI & LLMs,6,1,hotmart
+langchain-google-genai,Python,Generative AI & LLMs,4,4,brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline
+llama-index,Python,Generative AI & LLMs,3,2,hsmart; totvs
+codeinterpreter-api,Python,Generative AI & LLMs,2,1,codeinterpreter
+docling,Python,Generative AI & LLMs,2,1,Moon
+google-cloud-aiplatform (Vertex AI),Python,Generative AI & LLMs,2,1,content
+langchain-huggingface,Python,Generative AI & LLMs,2,1,lang-chain
+agno,Python,Generative AI & LLMs,,10,
+google-generativeai,Python,Generative AI & LLMs,,11,
+langgraph,Python,Generative AI & LLMs,,11,
+scikit-learn,Python,Machine Learning,138,28,DS_example; Data Science Challenge (Band VII); Downloads/train_classifier.py; Irisdb; Moon; TEMPO IPP
+torch (PyTorch),Python,Machine Learning,45,12,Describer; Desktop/main.py; Dissertation; Pictures/Wallpapers; echo; hotmart
+joblib,Python,Machine Learning,28,17,Downloads/collection_router_combined(1).py; Downloads/collection_router_combined.py; Downloads/train_classifier.py; V_M; best state of reasoning; brf
+nltk,Python,Machine Learning,24,10,best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hotrag; hsmart-infra
+rouge-score,Python,Machine Learning,8,7,brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart_pipeline; release_de_segunda; release_de_sexta
+prophet,Python,Machine Learning,5,2,Time-benchmark; data_scientist
+xgboost,Python,Machine Learning,5,2,Time-benchmark; exemplo
+feast,Python,Machine Learning,4,2,HISTORY; TEMPO IPP
+ortools,Python,Machine Learning,2,1,TEMPO IPP
+shap,Python,Machine Learning,2,1,exemplo
+statsmodels,Python,Machine Learning,2,1,Time-benchmark
+mlflow,Python,Machine Learning,,8,
+torch,Python,Machine Learning,,7,
+opencv-python,Python,Computer Vision,65,18,Desktop/broken_wpp.py; Desktop/wpp.py; Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py
+Pillow,Python,Computer Vision,49,10,Describer; Moon; V_M; info_scrap; infra_info_scrap; lara_rich
+ultralytics (YOLO),Python,Computer Vision,41,13,Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py; Downloads/vision (5).py; Downloads/vision.py
+pytesseract,Python,Computer Vision,17,6,Moon; V_M; info_scrap; thing; tot; totvs
+deepface,Python,Computer Vision,4,2,Video-Emotion-Analysis-System; reconhecimento
+easyocr,Python,Computer Vision,3,2,info_scrap; infra_info_scrap
+pycuda,Python,Computer Vision,3,2,generic-modeling; model-swine-counter
+tensorrt,Python,Computer Vision,3,2,generic-modeling; model-swine-counter
+bbox-visualizer,Python,Computer Vision,2,1,Video-Emotion-Analysis-System
+face-recognition,Python,Computer Vision,2,1,reconhecimento
+paddleocr,Python,Computer Vision,2,2,info_scrap; infra_info_scrap
+ultralytics,Python,Computer Vision,,5,
+numpy,Python,Data & ETL,427,46,DS_example; Desktop/direct_reasoning.py; Dissertation; Documents/direct_reasoning.py; HISTORY; Irisdb
+pandas,Python,Data & ETL,371,34,AgentVanna; DS_example; Data Science Challenge (Band VII); HISTORY; Irisdb; TEMPO IPP
+pyspark,Python,Data & ETL,143,9,DS_example; Irisdb; TEMPO IPP; a; config; dbmlops
+kedro,Python,Data & ETL,94,3,TEMPO IPP; nidavellir; teste
+python-docx,Python,Data & ETL,64,11,best state of reasoning; brf; brf-seopedro-chat-integration; generalization; hotrag; hsmart-infra
+PyPDF2,Python,Data & ETL,57,11,best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; content; hsmart-infra
+PyMuPDF,Python,Data & ETL,31,5,Moon; contrato; thing; tot; totvs
+beautifulsoup4,Python,Data & ETL,29,8,AgenteApi; V_M; brf; brf-seopedro-chat-integration_old; hotmart; hotrag
+playwright,Python,Data & ETL,24,2,V_M; v e m backup main
+scipy,Python,Data & ETL,23,10,Dissertation; Moon; Music; TEMPO IPP; data_scientist; dep-prediction
+pandera,Python,Data & ETL,17,2,HISTORY; TEMPO IPP
+geopandas,Python,Data & ETL,6,2,TEMPO IPP; teste
+camelot-py,Python,Data & ETL,2,1,Moon
+earthengine-api,Python,Data & ETL,2,1,stachelski
+instagrapi,Python,Data & ETL,2,1,V_M
+odfpy,Python,Data & ETL,2,2,tot; totvs
+openpyxl,Python,Data & ETL,2,2,tot; totvs
+playwright-stealth,Python,Data & ETL,2,1,V_M
+requests,Python,Backend & APIs,323,41,AgentVanna; AgenteApi; Desktop/good_wpp.py; Desktop/new_wpp.py; Downloads/vision (1).py; Downloads/vision (2).py
+fastapi,Python,Backend & APIs,250,24,always-monitoring; best state of reasoning; brf; brf-bot-curadoria-api; brf-iago-ia-orquestrador; brf-seopedro-chat-integration
+pydantic,Python,Backend & APIs,230,23,best state of reasoning; brf; brf-bot-curadoria-api; brf-iago-ia-orquestrador; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old
+aiohttp,Python,Backend & APIs,152,7,best state of reasoning; brf; brf-seopedro-chat-integration; hsmart-infra; release_de_segunda; release_de_sexta
+httpx,Python,Backend & APIs,152,14,always-monitoring; best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart_pipeline
+flask,Python,Backend & APIs,97,19,AgentVanna; AgenteApi; Describer; Desktop/main.py; V_M; Vanna-iot
+uvicorn,Python,Backend & APIs,54,19,always-monitoring; best state of reasoning; brf; brf-bot-curadoria-api; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old
+flasgger,Python,Backend & APIs,20,1,oink-api
+flask-jwt-extended,Python,Backend & APIs,19,2,AgenteApi; oink-api
+pydantic-settings,Python,Backend & APIs,14,7,content; lara_rich; licitacao-validation; recomendation; sand; tot
+streamlit,Python,Backend & APIs,11,3,arquivos; recomendation; stachelski
+werkzeug,Python,Backend & APIs,11,6,AgenteApi; V_M; always-monitoring; oink-api; recomendation; v e m backup main
+flask-cors,Python,Backend & APIs,8,6,AgentVanna; AgenteApi; V_M; mlops_asset_bundle; oink-api; vanna agent bkp
+flask-sqlalchemy,Python,Backend & APIs,8,4,AgenteApi; V_M; oink-api; v e m backup main
+uvloop,Python,Backend & APIs,7,2,tot; totvs
+click,Python,Backend & APIs,5,2,TEMPO IPP; Video-Emotion-Analysis-System
+typer,Python,Backend & APIs,5,1,lara_rich
+python-jose,Python,Backend & APIs,3,1,tot
+starlette,Python,Backend & APIs,2,1,always-monitoring
+pymongo,Python,Databases & Storage,435,14,best state of reasoning; brf; brf-bot-curadoria-api; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hotrag
+minio,Python,Databases & Storage,51,13,V_M; best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart-infra
+sqlalchemy,Python,Databases & Storage,40,5,Project_default(vanna); V_M; Vanna-iot; oink-api; v e m backup main
+beanie,Python,Databases & Storage,36,1,tot
+psycopg2,Python,Databases & Storage,15,5,AgentVanna; V_M; Vanna-iot; v e m backup main; vanna agent bkp
+bson,Python,Databases & Storage,13,8,best state of reasoning; brf; brf-bot-curadoria-api; brf-seopedro-chat-integration; hotrag; hsmart-infra
+motor,Python,Databases & Storage,4,2,brf-bot-curadoria-api; tot
+pymysql,Python,Databases & Storage,2,1,oink-api
+elasticsearch,Python,Databases & Storage,,8,
+redis,Python,Databases & Storage,,15,
+boto3 (AWS),Python,Cloud,10,6,brf; brf-seopedro-chat-integration_old; hsmart_pipeline; old; tot; totvs
+ibm-cloud-sdk-core,Python,Cloud,10,4,brf; brf-seopedro-chat-integration_old; hsmart-infra; hsmart_pipeline
+azure-sdk,Python,Cloud,4,3,TEMPO IPP; brf-bot-curadoria-api; teste
+ibm-cos-sdk (IBM Cloud),Python,Cloud,4,3,brf; brf-seopedro-chat-integration_old; hsmart_pipeline
+ibm-cos-sdk-core (IBM Cloud),Python,Cloud,4,3,brf; brf-seopedro-chat-integration_old; hsmart_pipeline
+azureml-sdk,Python,Cloud,3,2,TEMPO IPP; teste
+botocore (AWS),Python,Cloud,3,2,tot; totvs
+boto3,Python,Cloud,,10,
+ibm-cos-sdk,Python,Cloud,,4,
+prometheus-client,Python,MLOps & Observability,14,9,always-monitoring; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart_pipeline; recomendation
+tenacity,Python,MLOps & Observability,13,4,Moon; lara_rich; thing; tot
+structlog,Python,MLOps & Observability,11,1,tot
+paho-mqtt,Python,IoT & Messaging,6,3,blueprint-mqtt; oink-guardian-iot; old
+pennylane,Python,Quantum Computing,9,2,Dissertation; thing
+sympy,Python,Quantum Computing,7,1,Dissertation
+qiskit,Python,Quantum Computing,5,1,Dissertation
+qutip,Python,Quantum Computing,2,1,Dissertation
+ffmpeg-python,Python,Audio & Voice,8,7,Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py; Downloads/vision.py; Downloads/vision_fixed.py
+librosa,Python,Audio & Voice,3,1,echo
+matplotlib,Python,Visualization,129,25,DS_example; Dissertation; Irisdb; Music; Pictures/Wallpapers; Time-benchmark
+seaborn,Python,Visualization,19,11,DS_example; Irisdb; TEMPO IPP; a; arquivos; data_scientist
+plotly,Python,Visualization,7,5,AgentVanna; Pictures/Wallpapers; arquivos; stachelski; wpp
+rich,Python,Visualization,4,1,content
+ipywidgets,Python,Visualization,3,1,Dissertation
+matplotlib (toolkits),Python,Visualization,2,1,data_scientist
+pytest,Python,Testing & Quality,236,27,AgentVanna; HISTORY; Irisdb; TEMPO IPP; V_M; best state of reasoning
+astroid,Python,Testing & Quality,7,1,TEMPO IPP
+pylint,Python,Testing & Quality,6,1,TEMPO IPP
+pluggy,Python,Testing & Quality,3,2,TEMPO IPP; teste
+@testing-library/jest-dom,JavaScript/TypeScript,Frontend (JS/TS),,3,
+@testing-library/react,JavaScript/TypeScript,Frontend (JS/TS),,3,
+@types/node,JavaScript/TypeScript,Frontend (JS/TS),,4,
+@types/react,JavaScript/TypeScript,Frontend (JS/TS),,5,
+@types/react-dom,JavaScript/TypeScript,Frontend (JS/TS),,4,
+@vitejs/plugin-react,JavaScript/TypeScript,Frontend (JS/TS),,4,
+autoprefixer,JavaScript/TypeScript,Frontend (JS/TS),,4,
+axios,JavaScript/TypeScript,Frontend (JS/TS),,3,
+clsx,JavaScript/TypeScript,Frontend (JS/TS),,3,
+eslint,JavaScript/TypeScript,Frontend (JS/TS),,3,
+eslint-plugin-react-hooks,JavaScript/TypeScript,Frontend (JS/TS),,3,
+postcss,JavaScript/TypeScript,Frontend (JS/TS),,4,
+react,JavaScript/TypeScript,Frontend (JS/TS),,5,
+react-dom,JavaScript/TypeScript,Frontend (JS/TS),,4,
+react-router-dom,JavaScript/TypeScript,Frontend (JS/TS),,4,
+tailwindcss,JavaScript/TypeScript,Frontend (JS/TS),,4,
+typescript,JavaScript/TypeScript,Frontend (JS/TS),,5,
+vite,JavaScript/TypeScript,Frontend (JS/TS),,4,
+vitest,JavaScript/TypeScript,Frontend (JS/TS),,3,
+python-dotenv,Python,Utilities,221,26,AgentVanna; AgenteApi; Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py
+tqdm,Python,Utilities,103,7,best state of reasoning; brf; brf-seopedro-chat-integration; content; hsmart-infra; release_de_segunda
+python-slugify,Python,Utilities,26,2,V_M; v e m backup main
+pyyaml,Python,Utilities,22,9,HISTORY; TEMPO IPP; Video-Emotion-Analysis-System; infra_info_scrap; model-swine-counter; nidavellir
+python-dateutil,Python,Utilities,11,5,Moon; TEMPO IPP; brf-iago-ia-orquestrador; brf-seopedro-chat-integration; teste
+unidecode,Python,Utilities,11,4,brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline
+ipython,Python,Utilities,3,1,Dissertation
+cookiecutter,Python,Utilities,2,1,TEMPO IPP
+pendulum,Python,Utilities,2,1,old
+qrcode,Python,Utilities,2,1,V_M
+anthropic,Python,Other (Python),2,1,totvs
+asyncpg,Python,Other (Python),2,2,tot; totvs
+flask_opencv_streamer,Python,Other (Python),2,1,Video-Emotion-Analysis-System
+mcp,Python,Other (Python),2,1,totvs
+onnx,Python,Other (Python),2,1,oink-guardian-iot
+onnxruntime,Python,Other (Python),2,1,oink-guardian-iot
+orjson,Python,Other (Python),2,2,tot; totvs
+pptx,Python,Other (Python),2,2,tot; totvs
+pytz,Python,Other (Python),2,2,release_de_segunda; release_prd
+shapely,Python,Other (Python),2,1,oink-guardian-iot
+sqlglot,Python,Other (Python),2,1,brf-iago-ia-orquestrador
+striprtf,Python,Other (Python),2,2,tot; totvs
+aiofiles,Python,Other (requirements),,8,
+azure-identity,Python,Other (requirements),,8,
+azure-keyvault-secrets,Python,Other (requirements),,11,
+black,Python,Other (requirements),,17,
+cloudpickle,Python,Other (requirements),,3,
+contourpy,Python,Other (requirements),,3,
+coverage,Python,Other (requirements),,8,
+cycler,Python,Other (requirements),,3,
+databricks-connect,Python,Other (requirements),,4,
+debugpy,Python,Other (requirements),,4,
+elasticsearch-dsl,Python,Other (requirements),,7,
+flake8,Python,Other (requirements),,13,
+fonttools,Python,Other (requirements),,3,
+fsspec,Python,Other (requirements),,3,
+git+https://github.com/projetaai/kedro-projetaai.git@develop,Python,Other (requirements),,4,
+git+https://github.com/projetaai/projetaai-azure.git@removing_not_necessary_function,Python,Other (requirements),,4,
+hdfs,Python,Other (requirements),,4,
+ipdb,Python,Other (requirements),,8,
+ipykernel,Python,Other (requirements),,3,
+isort,Python,Other (requirements),,4,
+jinja2,Python,Other (requirements),,5,
+jsonlines,Python,Other (requirements),,7,
+jsonschema,Python,Other (requirements),,6,
+jupyter,Python,Other (requirements),,3,
+jupyterlab,Python,Other (requirements),,4,
+kedro-viz,Python,Other (requirements),,3,
+kiwisolver,Python,Other (requirements),,3,
+mongomock,Python,Other (requirements),,6,
+mypy,Python,Other (requirements),,9,
+opentelemetry-api,Python,Other (requirements),,9,
+opentelemetry-exporter-prometheus,Python,Other (requirements),,9,
+opentelemetry-instrumentation-fastapi,Python,Other (requirements),,7,
+opentelemetry-instrumentation-requests,Python,Other (requirements),,7,
+opentelemetry-sdk,Python,Other (requirements),,9,
+pre-commit,Python,Other (requirements),,4,
+psutil,Python,Other (requirements),,5,
+psycopg2-binary,Python,Other (requirements),,4,
+pyarrow,Python,Other (requirements),,3,
+pygments,Python,Other (requirements),,3,
+pyjwt,Python,Other (requirements),,4,
+pyparsing,Python,Other (requirements),,3,
+pytest-asyncio,Python,Other (requirements),,10,
+pytest-cov,Python,Other (requirements),,15,
+pytest-json-report,Python,Other (requirements),,6,
+pytest-mock,Python,Other (requirements),,10,
+pytest-timeout,Python,Other (requirements),,6,
+pytest-xdist,Python,Other (requirements),,6,
+python-json-logger,Python,Other (requirements),,8,
+python-multipart,Python,Other (requirements),,16,
+python-pptx,Python,Other (requirements),,6,
+ragas,Python,Other (requirements),,3,
+s3fs,Python,Other (requirements),,4,
+torchvision,Python,Other (requirements),,3,
+unstructured,Python,Other (requirements),,5,

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitor Schultz — Portfólio</title><style>
+:root{--bg:#0d1117;--panel:#161b22;--border:#30363d;--txt:#e6edf3;--mut:#8b949e;--acc:#58a6ff;--acc2:#3fb950;--tag:#1f6feb22}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{padding:64px 0 40px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#161b22,#0d1117)}
+h1{font-size:2.4rem}.sub{color:var(--acc);font-size:1.15rem;margin:6px 0 14px}
+.contact{color:var(--mut);font-size:.95rem}.contact a{color:var(--acc);text-decoration:none}
+section{padding:44px 0;border-bottom:1px solid var(--border)}
+h2{font-size:1.5rem;margin-bottom:20px;color:var(--acc)}
+h3{font-size:1.05rem;margin-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px;text-align:center}
+.stat b{display:block;font-size:1.9rem;color:var(--acc2)}
+.stat span{color:var(--mut);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px}
+.card p{color:var(--mut);font-size:.9rem;margin:6px 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:var(--tag);border:1px solid #1f6feb55;color:var(--acc);border-radius:999px;padding:1px 10px;font-size:.75rem}
+table{width:100%;border-collapse:collapse;font-size:.85rem}
+th,td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--panel);color:var(--acc);cursor:default}
+td.num{text-align:right;white-space:nowrap}td.proj{color:var(--mut);font-size:.78rem}
+.controls{display:flex;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+input,select{background:var(--panel);border:1px solid var(--border);color:var(--txt);border-radius:8px;padding:8px 12px;font-size:.9rem}
+input{flex:1;min-width:220px}
+footer{padding:28px 0;color:var(--mut);font-size:.85rem;text-align:center}
+.note{color:var(--mut);font-size:.85rem;margin-top:10px}
+@media print{body{background:#fff;color:#111}.card,.stat{border-color:#ccc}}
+</style></head>
+<body>
+<header><div class="wrap">
+<h1>Vitor Schultz</h1>
+<p class="sub">Engenheiro de Machine Learning · IA Generativa · MLOps</p>
+<p class="contact">📧 <a href="mailto:xultezz@gmail.com">xultezz@gmail.com</a> ·
+🐙 <a href="https://github.com/schultzvv">github.com/schultzvv</a> ·
+📄 <a href="curriculo.html">Currículo</a> ·
+📑 <a href="stack_bibliotecas.csv">Tabela de bibliotecas (CSV)</a> ·
+🇺🇸 <a href="_eng/index.html">English version</a></p>
+</div></header>
+
+<section><div class="wrap">
+<h2>Em números <span style="color:var(--mut);font-size:.8rem">(varredura completa desta máquina, nov/2026)</span></h2>
+<div class="stats">
+<div class="stat"><b>6.818</b><span>arquivos .py próprios</span></div>
+<div class="stat"><b>165</b><span>Dockerfiles</span></div>
+<div class="stat"><b>150</b><span>docker-compose</span></div>
+<div class="stat"><b>107</b><span>projetos</span></div>
+<div class="stat"><b>219</b><span>bibliotecas usadas</span></div>
+</div>
+</div></section>
+
+<section><div class="wrap"><h2>Áreas de atuação</h2><div class="grid"><div class="card"><h3>🤖 IA Generativa & RAG</h3><p>LangChain/LangGraph, agentes (Agno, Vanna), bancos vetoriais (Qdrant, ChromaDB, Elasticsearch), embeddings, OpenAI/Gemini/Watson, avaliação de LLMs</p></div>
+<div class="card"><h3>📊 Machine Learning & Data Science</h3><p>scikit-learn, PyTorch, XGBoost, Prophet, SHAP, séries temporais, feature engineering, MLflow</p></div>
+<div class="card"><h3>👁️ Visão Computacional & Edge</h3><p>YOLO (det/pose/seg), OCR (Tesseract, EasyOCR, PaddleOCR), DeepFace, ONNX/TensorRT, Jetson</p></div>
+<div class="card"><h3>🔧 Engenharia de Dados</h3><p>PySpark, Databricks (medalhão, Asset Bundles), Airflow, Kedro, Pandera, MinIO, scraping</p></div>
+<div class="card"><h3>🌐 Backend & APIs</h3><p>FastAPI, Flask (JWT/RBAC), Pydantic, async (httpx/aiohttp), Streamlit, SQLAlchemy</p></div>
+<div class="card"><h3>🗄️ Bancos & Mensageria</h3><p>MongoDB (pymongo/beanie/motor), PostgreSQL, Redis, Elasticsearch, MQTT (paho/Mosquitto)</p></div>
+<div class="card"><h3>🚀 MLOps & DevOps</h3><p>Docker (165 Dockerfiles), Compose, GHCR/CI, Prometheus, Grafana, OpenTelemetry, SonarQube, nginx</p></div>
+<div class="card"><h3>☁️ Cloud</h3><p>GCP (Gemini, Vertex AI, Cloud Functions), AWS (boto3, SQS), Azure (Key Vault, Identity), IBM Cloud/Watson</p></div>
+<div class="card"><h3>⚛️ Computação Quântica</h3><p>Qiskit, PennyLane, QuTiP — pesquisa de mestrado em sistemas quânticos abertos</p></div></div></div></section>
+
+<section><div class="wrap"><h2>Projetos em destaque</h2><div class="grid"><div class="card"><h3>Seo Pedro — Plataforma RAG conversacional (BRF)</h3><p>Plataforma de chat corporativo com arquitetura de microsserviços (ingestão, retrieval, avaliação), roteamento multi-collection, memória de conversa, reranking por votação e avaliação automática de respostas (ROUGE). Deploy com imagens versionadas em GHCR e múltiplos ambientes de release.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Elasticsearch</span><span class="tag">Qdrant</span><span class="tag">Redis</span><span class="tag">MongoDB</span><span class="tag">MinIO</span><span class="tag">Docker</span><span class="tag">OpenTelemetry</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div></div>
+<div class="card"><h3>Iago — Orquestrador de agentes de IA (BRF)</h3><p>Serviço orquestrador de agentes LLM com API FastAPI e containerização dedicada.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LLM Agents</span><span class="tag">Docker</span></div></div>
+<div class="card"><h3>HSmart — Sistema multi-agente multi-collection</h3><p>Sistema de roteamento inteligente de queries entre agentes especializados, com geração automática de agentes, supervisor com contexto, otimização de queries, auditoria e relatórios de cobertura.</p><div class="tags"><span class="tag">Python</span><span class="tag">Agno</span><span class="tag">LangChain</span><span class="tag">Qdrant</span><span class="tag">MinIO</span><span class="tag">Redis</span><span class="tag">FastAPI</span><span class="tag">Docker Compose</span></div></div>
+<div class="card"><h3>Moon & Contrato — Extração estruturada de documentos</h3><p>Pipelines de extração de campos em contratos e documentos: OCR, extratores determinísticos e iterativos, motor de regras, chain-of-thought com Gemini, geração de relatórios e controle de SLA.</p><div class="tags"><span class="tag">Python</span><span class="tag">Gemini</span><span class="tag">OCR</span><span class="tag">PyMuPDF</span><span class="tag">Pydantic</span><span class="tag">Cloud Functions</span><span class="tag">RAG</span></div></div>
+<div class="card"><h3>AgentVanna / Vanna-IoT — Agentes text-to-SQL</h3><p>Agentes de linguagem natural para consulta a múltiplos bancos (finanças, IoT), com health-check, suíte de testes de perguntas e visualização de grafos.</p><div class="tags"><span class="tag">Python</span><span class="tag">Vanna</span><span class="tag">LLM</span><span class="tag">SQL</span><span class="tag">Flask</span><span class="tag">Testes</span></div></div>
+<div class="card"><h3>Visão computacional & Edge AI</h3><p>Treinamento e deploy de modelos YOLO (detecção, pose, segmentação, classificação), exportação ONNX/TensorRT e inferência embarcada em Jetson Nano — incluindo contador de suínos integrado a IoT via MQTT (oink-guardian).</p><div class="tags"><span class="tag">PyTorch</span><span class="tag">Ultralytics YOLO</span><span class="tag">OpenCV</span><span class="tag">ONNX</span><span class="tag">TensorRT</span><span class="tag">Jetson Nano</span><span class="tag">MQTT</span><span class="tag">Docker</span></div></div>
+<div class="card"><h3>MLOps em Databricks — Asset Bundles & Medalhão</h3><p>Templates e projetos de MLOps com Databricks Asset Bundles: ingestão bronze → silver → gold, treino e inferência com MLflow, feature store, monitoramento e testes de qualidade de dados.</p><div class="tags"><span class="tag">PySpark</span><span class="tag">Databricks</span><span class="tag">MLflow</span><span class="tag">Feature Store</span><span class="tag">Pandera</span><span class="tag">CI/CD</span><span class="tag">Cookiecutter</span></div></div>
+<div class="card"><h3>Oink API — Backend de gestão e controle de acesso</h3><p>API Flask completa com autenticação JWT, RBAC (grupos, papéis, permissões), dezenas de rotas de domínio (câmeras, espaços, turnos, licenças, relatórios) e seeds de dados.</p><div class="tags"><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">JWT</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Swagger</span></div></div>
+<div class="card"><h3>Info Scrap — Inteligência de e-commerce</h3><p>Extração de produtos de e-commerce combinando scraping (Playwright), detecção visual YOLO e OCR, com API de consulta.</p><div class="tags"><span class="tag">Playwright</span><span class="tag">YOLO</span><span class="tag">OCR</span><span class="tag">BeautifulSoup</span><span class="tag">FastAPI</span></div></div>
+<div class="card"><h3>Pipelines de dados com Airflow</h3><p>DAGs de orquestração (ingestão, transformação, integração com AWS SQS) e pipelines avançados de dados.</p><div class="tags"><span class="tag">Apache Airflow</span><span class="tag">AWS SQS</span><span class="tag">Boto3</span><span class="tag">ETL</span></div></div>
+<div class="card"><h3>Echo — Processamento de voz</h3><p>Pipeline de áudio com captura, filtros, embeddings, autoencoder e vocoder para processamento/síntese de voz.</p><div class="tags"><span class="tag">PyTorch</span><span class="tag">Librosa</span><span class="tag">Autoencoder</span><span class="tag">Docker</span></div></div>
+<div class="card"><h3>Dissertação — Simulação de sistemas quânticos abertos</h3><p>Mestrado: simulação de canais quânticos (mapas de Kraus), dinâmica markoviana e não-markoviana, coerência e distâncias quânticas, com validação em VQAs.</p><div class="tags"><span class="tag">Qiskit</span><span class="tag">PennyLane</span><span class="tag">QuTiP</span><span class="tag">NumPy</span><span class="tag">SymPy</span><span class="tag">Matplotlib</span></div></div>
+<div class="card"><h3>Reconhecimento facial & análise de emoções</h3><p>Serviços de reconhecimento facial e análise de emoções em vídeo.</p><div class="tags"><span class="tag">DeepFace</span><span class="tag">face-recognition</span><span class="tag">OpenCV</span><span class="tag">Flask</span></div></div>
+<div class="card"><h3>Benchmark de séries temporais</h3><p>Comparativo de modelos de previsão (Prophet, statsmodels, ML) em séries temporais.</p><div class="tags"><span class="tag">Prophet</span><span class="tag">statsmodels</span><span class="tag">scikit-learn</span><span class="tag">pandas</span></div></div>
+<div class="card"><h3>SolicitAI / Motor de triagem (TOTVS)</h3><p>Serviços de IA para triagem e atendimento de solicitações.</p><div class="tags"><span class="tag">Python</span><span class="tag">LLM</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div></div></div></div></section>
+
+<section><div class="wrap"><h2>Infraestrutura & serviços que já operei</h2>
+<div class="tags" style="gap:8px">
+<span class="tag">Redis</span><span class="tag">Qdrant</span><span class="tag">MongoDB</span>
+<span class="tag">Elasticsearch + Kibana</span><span class="tag">MinIO</span><span class="tag">PostgreSQL</span>
+<span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">OpenTelemetry</span>
+<span class="tag">Ollama</span><span class="tag">Mosquitto (MQTT)</span><span class="tag">nginx</span>
+<span class="tag">SonarQube</span><span class="tag">GitHub Container Registry</span>
+<span class="tag">Databricks</span><span class="tag">Airflow</span><span class="tag">Jetson / NVIDIA L4T</span>
+<span class="tag">mongo-express</span><span class="tag">code-server</span>
+</div>
+<p class="note">Imagens-base mais usadas nos Dockerfiles: python:3.9→3.13-slim, node:20-alpine, nginx:1.27-alpine, openjdk-8, dotnet 8, nvcr.io/nvidia/l4t-base (Jetson), eclipse-mosquitto, miniconda3.</p>
+</div></section>
+
+<section><div class="wrap"><h2>Stack completa — bibliotecas encontradas no código</h2>
+<div class="controls">
+<input id="q" type="search" placeholder="Filtrar biblioteca ou projeto…">
+<select id="cat"><option value="">Todas as categorias</option><option value="IA Generativa &amp; LLMs">IA Generativa &amp; LLMs</option>
+<option value="Machine Learning">Machine Learning</option>
+<option value="Visão Computacional">Visão Computacional</option>
+<option value="Dados &amp; ETL">Dados &amp; ETL</option>
+<option value="Backend &amp; APIs">Backend &amp; APIs</option>
+<option value="Bancos de Dados &amp; Storage">Bancos de Dados &amp; Storage</option>
+<option value="Cloud">Cloud</option>
+<option value="MLOps &amp; Observabilidade">MLOps &amp; Observabilidade</option>
+<option value="IoT &amp; Mensageria">IoT &amp; Mensageria</option>
+<option value="Computação Quântica">Computação Quântica</option>
+<option value="Áudio &amp; Voz">Áudio &amp; Voz</option>
+<option value="Visualização">Visualização</option>
+<option value="Testes &amp; Qualidade">Testes &amp; Qualidade</option>
+<option value="Frontend (JS/TS)">Frontend (JS/TS)</option>
+<option value="Utilitários">Utilitários</option>
+<option value="Outras (Python)">Outras (Python)</option>
+<option value="Outras (requirements)">Outras (requirements)</option></select>
+</div>
+<div style="max-height:600px;overflow:auto;border:1px solid var(--border);border-radius:10px">
+<table id="tbl"><thead><tr>
+<th>Biblioteca</th><th>Linguagem</th><th>Categoria</th><th>Arquivos</th><th>Projetos</th><th>Projetos (exemplos)</th>
+</tr></thead><tbody><tr data-cat="IA Generativa &amp; LLMs"><td>google-generativeai / google-cloud</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">320</td><td class="num">17</td><td class="proj">Desktop/direct_reasoning.py; Documents/direct_reasoning.py; Moon; Music; best state of reasoning; brf</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langsmith</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">101</td><td class="num">6</td><td class="proj">best state of reasoning; brf; brf-seopedro-chat-integration; release_de_segunda; release_de_sexta; release_prd</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>qdrant-client</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">60</td><td class="num">14</td><td class="proj">AgentVanna; Desktop/main.py; Downloads/collection_router_combined(1).py; Downloads/collection_router_combined.py; Downloads/voting_reranker_router.py; V_M</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>openai</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">57</td><td class="num">7</td><td class="proj">AgenteApi; V_M; brf-seopedro-chat-integration; hsmart; release_de_segunda; release_de_sexta</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>sentence-transformers</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">51</td><td class="num">13</td><td class="proj">AgentVanna; Desktop/main.py; Moon; best state of reasoning; brf; brf-seopedro-chat-integration</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain-core</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">45</td><td class="num">10</td><td class="proj">V_M; brf; brf-iago-ia-orquestrador; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hotrag</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">38</td><td class="num">13</td><td class="proj">AgenteApi; V_M; best state of reasoning; brf; brf-iago-ia-orquestrador; brf-seopedro-chat-integration</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>transformers</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">24</td><td class="num">8</td><td class="proj">Describer; Desktop/main.py; echo; hotmart; info_scrap; infra_info_scrap</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain-community</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">18</td><td class="num">7</td><td class="proj">V_M; brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline; lang-chain</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain-text-splitters</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">12</td><td class="num">4</td><td class="proj">brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>ibm-watson</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">10</td><td class="num">4</td><td class="proj">brf; brf-seopedro-chat-integration_old; hsmart-infra; hsmart_pipeline</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain-openai</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">10</td><td class="num">4</td><td class="proj">AgenteApi; V_M; brf-iago-ia-orquestrador; v e m backup main</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>vanna</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">10</td><td class="num">4</td><td class="proj">AgentVanna; AgenteApi; Vanna-iot; vanna agent bkp</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>chromadb</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">6</td><td class="num">1</td><td class="proj">hotmart</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain-google-genai</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">4</td><td class="num">4</td><td class="proj">brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>llama-index</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">3</td><td class="num">2</td><td class="proj">hsmart; totvs</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>codeinterpreter-api</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">2</td><td class="num">1</td><td class="proj">codeinterpreter</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>docling</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">2</td><td class="num">1</td><td class="proj">Moon</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>google-cloud-aiplatform (Vertex AI)</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">2</td><td class="num">1</td><td class="proj">content</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langchain-huggingface</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">2</td><td class="num">1</td><td class="proj">lang-chain</td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>agno</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">—</td><td class="num">10</td><td class="proj"></td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>google-generativeai</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">—</td><td class="num">11</td><td class="proj"></td></tr>
+<tr data-cat="IA Generativa &amp; LLMs"><td>langgraph</td><td>Python</td><td>IA Generativa &amp; LLMs</td><td class="num">—</td><td class="num">11</td><td class="proj"></td></tr>
+<tr data-cat="Machine Learning"><td>scikit-learn</td><td>Python</td><td>Machine Learning</td><td class="num">138</td><td class="num">28</td><td class="proj">DS_example; Data Science Challenge (Band VII); Downloads/train_classifier.py; Irisdb; Moon; TEMPO IPP</td></tr>
+<tr data-cat="Machine Learning"><td>torch (PyTorch)</td><td>Python</td><td>Machine Learning</td><td class="num">45</td><td class="num">12</td><td class="proj">Describer; Desktop/main.py; Dissertation; Pictures/Wallpapers; echo; hotmart</td></tr>
+<tr data-cat="Machine Learning"><td>joblib</td><td>Python</td><td>Machine Learning</td><td class="num">28</td><td class="num">17</td><td class="proj">Downloads/collection_router_combined(1).py; Downloads/collection_router_combined.py; Downloads/train_classifier.py; V_M; best state of reasoning; brf</td></tr>
+<tr data-cat="Machine Learning"><td>nltk</td><td>Python</td><td>Machine Learning</td><td class="num">24</td><td class="num">10</td><td class="proj">best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hotrag; hsmart-infra</td></tr>
+<tr data-cat="Machine Learning"><td>rouge-score</td><td>Python</td><td>Machine Learning</td><td class="num">8</td><td class="num">7</td><td class="proj">brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart_pipeline; release_de_segunda; release_de_sexta</td></tr>
+<tr data-cat="Machine Learning"><td>prophet</td><td>Python</td><td>Machine Learning</td><td class="num">5</td><td class="num">2</td><td class="proj">Time-benchmark; data_scientist</td></tr>
+<tr data-cat="Machine Learning"><td>xgboost</td><td>Python</td><td>Machine Learning</td><td class="num">5</td><td class="num">2</td><td class="proj">Time-benchmark; exemplo</td></tr>
+<tr data-cat="Machine Learning"><td>feast</td><td>Python</td><td>Machine Learning</td><td class="num">4</td><td class="num">2</td><td class="proj">HISTORY; TEMPO IPP</td></tr>
+<tr data-cat="Machine Learning"><td>ortools</td><td>Python</td><td>Machine Learning</td><td class="num">2</td><td class="num">1</td><td class="proj">TEMPO IPP</td></tr>
+<tr data-cat="Machine Learning"><td>shap</td><td>Python</td><td>Machine Learning</td><td class="num">2</td><td class="num">1</td><td class="proj">exemplo</td></tr>
+<tr data-cat="Machine Learning"><td>statsmodels</td><td>Python</td><td>Machine Learning</td><td class="num">2</td><td class="num">1</td><td class="proj">Time-benchmark</td></tr>
+<tr data-cat="Machine Learning"><td>mlflow</td><td>Python</td><td>Machine Learning</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Machine Learning"><td>torch</td><td>Python</td><td>Machine Learning</td><td class="num">—</td><td class="num">7</td><td class="proj"></td></tr>
+<tr data-cat="Visão Computacional"><td>opencv-python</td><td>Python</td><td>Visão Computacional</td><td class="num">65</td><td class="num">18</td><td class="proj">Desktop/broken_wpp.py; Desktop/wpp.py; Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py</td></tr>
+<tr data-cat="Visão Computacional"><td>Pillow</td><td>Python</td><td>Visão Computacional</td><td class="num">49</td><td class="num">10</td><td class="proj">Describer; Moon; V_M; info_scrap; infra_info_scrap; lara_rich</td></tr>
+<tr data-cat="Visão Computacional"><td>ultralytics (YOLO)</td><td>Python</td><td>Visão Computacional</td><td class="num">41</td><td class="num">13</td><td class="proj">Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py; Downloads/vision (5).py; Downloads/vision.py</td></tr>
+<tr data-cat="Visão Computacional"><td>pytesseract</td><td>Python</td><td>Visão Computacional</td><td class="num">17</td><td class="num">6</td><td class="proj">Moon; V_M; info_scrap; thing; tot; totvs</td></tr>
+<tr data-cat="Visão Computacional"><td>deepface</td><td>Python</td><td>Visão Computacional</td><td class="num">4</td><td class="num">2</td><td class="proj">Video-Emotion-Analysis-System; reconhecimento</td></tr>
+<tr data-cat="Visão Computacional"><td>easyocr</td><td>Python</td><td>Visão Computacional</td><td class="num">3</td><td class="num">2</td><td class="proj">info_scrap; infra_info_scrap</td></tr>
+<tr data-cat="Visão Computacional"><td>pycuda</td><td>Python</td><td>Visão Computacional</td><td class="num">3</td><td class="num">2</td><td class="proj">generic-modeling; model-swine-counter</td></tr>
+<tr data-cat="Visão Computacional"><td>tensorrt</td><td>Python</td><td>Visão Computacional</td><td class="num">3</td><td class="num">2</td><td class="proj">generic-modeling; model-swine-counter</td></tr>
+<tr data-cat="Visão Computacional"><td>bbox-visualizer</td><td>Python</td><td>Visão Computacional</td><td class="num">2</td><td class="num">1</td><td class="proj">Video-Emotion-Analysis-System</td></tr>
+<tr data-cat="Visão Computacional"><td>face-recognition</td><td>Python</td><td>Visão Computacional</td><td class="num">2</td><td class="num">1</td><td class="proj">reconhecimento</td></tr>
+<tr data-cat="Visão Computacional"><td>paddleocr</td><td>Python</td><td>Visão Computacional</td><td class="num">2</td><td class="num">2</td><td class="proj">info_scrap; infra_info_scrap</td></tr>
+<tr data-cat="Visão Computacional"><td>ultralytics</td><td>Python</td><td>Visão Computacional</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr>
+<tr data-cat="Dados &amp; ETL"><td>numpy</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">427</td><td class="num">46</td><td class="proj">DS_example; Desktop/direct_reasoning.py; Dissertation; Documents/direct_reasoning.py; HISTORY; Irisdb</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>pandas</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">371</td><td class="num">34</td><td class="proj">AgentVanna; DS_example; Data Science Challenge (Band VII); HISTORY; Irisdb; TEMPO IPP</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>pyspark</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">143</td><td class="num">9</td><td class="proj">DS_example; Irisdb; TEMPO IPP; a; config; dbmlops</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>kedro</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">94</td><td class="num">3</td><td class="proj">TEMPO IPP; nidavellir; teste</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>python-docx</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">64</td><td class="num">11</td><td class="proj">best state of reasoning; brf; brf-seopedro-chat-integration; generalization; hotrag; hsmart-infra</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>PyPDF2</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">57</td><td class="num">11</td><td class="proj">best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; content; hsmart-infra</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>PyMuPDF</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">31</td><td class="num">5</td><td class="proj">Moon; contrato; thing; tot; totvs</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>beautifulsoup4</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">29</td><td class="num">8</td><td class="proj">AgenteApi; V_M; brf; brf-seopedro-chat-integration_old; hotmart; hotrag</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>playwright</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">24</td><td class="num">2</td><td class="proj">V_M; v e m backup main</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>scipy</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">23</td><td class="num">10</td><td class="proj">Dissertation; Moon; Music; TEMPO IPP; data_scientist; dep-prediction</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>pandera</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">17</td><td class="num">2</td><td class="proj">HISTORY; TEMPO IPP</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>geopandas</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">6</td><td class="num">2</td><td class="proj">TEMPO IPP; teste</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>camelot-py</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">2</td><td class="num">1</td><td class="proj">Moon</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>earthengine-api</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">2</td><td class="num">1</td><td class="proj">stachelski</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>instagrapi</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">2</td><td class="num">1</td><td class="proj">V_M</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>odfpy</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">2</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>openpyxl</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">2</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Dados &amp; ETL"><td>playwright-stealth</td><td>Python</td><td>Dados &amp; ETL</td><td class="num">2</td><td class="num">1</td><td class="proj">V_M</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>requests</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">323</td><td class="num">41</td><td class="proj">AgentVanna; AgenteApi; Desktop/good_wpp.py; Desktop/new_wpp.py; Downloads/vision (1).py; Downloads/vision (2).py</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>fastapi</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">250</td><td class="num">24</td><td class="proj">always-monitoring; best state of reasoning; brf; brf-bot-curadoria-api; brf-iago-ia-orquestrador; brf-seopedro-chat-integration</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>pydantic</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">230</td><td class="num">23</td><td class="proj">best state of reasoning; brf; brf-bot-curadoria-api; brf-iago-ia-orquestrador; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>aiohttp</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">152</td><td class="num">7</td><td class="proj">best state of reasoning; brf; brf-seopedro-chat-integration; hsmart-infra; release_de_segunda; release_de_sexta</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>httpx</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">152</td><td class="num">14</td><td class="proj">always-monitoring; best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart_pipeline</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>flask</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">97</td><td class="num">19</td><td class="proj">AgentVanna; AgenteApi; Describer; Desktop/main.py; V_M; Vanna-iot</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>uvicorn</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">54</td><td class="num">19</td><td class="proj">always-monitoring; best state of reasoning; brf; brf-bot-curadoria-api; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>flasgger</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">20</td><td class="num">1</td><td class="proj">oink-api</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>flask-jwt-extended</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">19</td><td class="num">2</td><td class="proj">AgenteApi; oink-api</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>pydantic-settings</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">14</td><td class="num">7</td><td class="proj">content; lara_rich; licitacao-validation; recomendation; sand; tot</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>streamlit</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">11</td><td class="num">3</td><td class="proj">arquivos; recomendation; stachelski</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>werkzeug</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">11</td><td class="num">6</td><td class="proj">AgenteApi; V_M; always-monitoring; oink-api; recomendation; v e m backup main</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>flask-cors</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">8</td><td class="num">6</td><td class="proj">AgentVanna; AgenteApi; V_M; mlops_asset_bundle; oink-api; vanna agent bkp</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>flask-sqlalchemy</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">8</td><td class="num">4</td><td class="proj">AgenteApi; V_M; oink-api; v e m backup main</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>uvloop</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">7</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>click</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">5</td><td class="num">2</td><td class="proj">TEMPO IPP; Video-Emotion-Analysis-System</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>typer</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">5</td><td class="num">1</td><td class="proj">lara_rich</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>python-jose</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">3</td><td class="num">1</td><td class="proj">tot</td></tr>
+<tr data-cat="Backend &amp; APIs"><td>starlette</td><td>Python</td><td>Backend &amp; APIs</td><td class="num">2</td><td class="num">1</td><td class="proj">always-monitoring</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>pymongo</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">435</td><td class="num">14</td><td class="proj">best state of reasoning; brf; brf-bot-curadoria-api; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hotrag</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>minio</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">51</td><td class="num">13</td><td class="proj">V_M; best state of reasoning; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart-infra</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>sqlalchemy</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">40</td><td class="num">5</td><td class="proj">Project_default(vanna); V_M; Vanna-iot; oink-api; v e m backup main</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>beanie</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">36</td><td class="num">1</td><td class="proj">tot</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>psycopg2</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">15</td><td class="num">5</td><td class="proj">AgentVanna; V_M; Vanna-iot; v e m backup main; vanna agent bkp</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>bson</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">13</td><td class="num">8</td><td class="proj">best state of reasoning; brf; brf-bot-curadoria-api; brf-seopedro-chat-integration; hotrag; hsmart-infra</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>motor</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">4</td><td class="num">2</td><td class="proj">brf-bot-curadoria-api; tot</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>pymysql</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">2</td><td class="num">1</td><td class="proj">oink-api</td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>elasticsearch</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Bancos de Dados &amp; Storage"><td>redis</td><td>Python</td><td>Bancos de Dados &amp; Storage</td><td class="num">—</td><td class="num">15</td><td class="proj"></td></tr>
+<tr data-cat="Cloud"><td>boto3 (AWS)</td><td>Python</td><td>Cloud</td><td class="num">10</td><td class="num">6</td><td class="proj">brf; brf-seopedro-chat-integration_old; hsmart_pipeline; old; tot; totvs</td></tr>
+<tr data-cat="Cloud"><td>ibm-cloud-sdk-core</td><td>Python</td><td>Cloud</td><td class="num">10</td><td class="num">4</td><td class="proj">brf; brf-seopedro-chat-integration_old; hsmart-infra; hsmart_pipeline</td></tr>
+<tr data-cat="Cloud"><td>azure-sdk</td><td>Python</td><td>Cloud</td><td class="num">4</td><td class="num">3</td><td class="proj">TEMPO IPP; brf-bot-curadoria-api; teste</td></tr>
+<tr data-cat="Cloud"><td>ibm-cos-sdk (IBM Cloud)</td><td>Python</td><td>Cloud</td><td class="num">4</td><td class="num">3</td><td class="proj">brf; brf-seopedro-chat-integration_old; hsmart_pipeline</td></tr>
+<tr data-cat="Cloud"><td>ibm-cos-sdk-core (IBM Cloud)</td><td>Python</td><td>Cloud</td><td class="num">4</td><td class="num">3</td><td class="proj">brf; brf-seopedro-chat-integration_old; hsmart_pipeline</td></tr>
+<tr data-cat="Cloud"><td>azureml-sdk</td><td>Python</td><td>Cloud</td><td class="num">3</td><td class="num">2</td><td class="proj">TEMPO IPP; teste</td></tr>
+<tr data-cat="Cloud"><td>botocore (AWS)</td><td>Python</td><td>Cloud</td><td class="num">3</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Cloud"><td>boto3</td><td>Python</td><td>Cloud</td><td class="num">—</td><td class="num">10</td><td class="proj"></td></tr>
+<tr data-cat="Cloud"><td>ibm-cos-sdk</td><td>Python</td><td>Cloud</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="MLOps &amp; Observabilidade"><td>prometheus-client</td><td>Python</td><td>MLOps &amp; Observabilidade</td><td class="num">14</td><td class="num">9</td><td class="proj">always-monitoring; brf; brf-seopedro-chat-integration; brf-seopedro-chat-integration_old; hsmart_pipeline; recomendation</td></tr>
+<tr data-cat="MLOps &amp; Observabilidade"><td>tenacity</td><td>Python</td><td>MLOps &amp; Observabilidade</td><td class="num">13</td><td class="num">4</td><td class="proj">Moon; lara_rich; thing; tot</td></tr>
+<tr data-cat="MLOps &amp; Observabilidade"><td>structlog</td><td>Python</td><td>MLOps &amp; Observabilidade</td><td class="num">11</td><td class="num">1</td><td class="proj">tot</td></tr>
+<tr data-cat="IoT &amp; Mensageria"><td>paho-mqtt</td><td>Python</td><td>IoT &amp; Mensageria</td><td class="num">6</td><td class="num">3</td><td class="proj">blueprint-mqtt; oink-guardian-iot; old</td></tr>
+<tr data-cat="Computação Quântica"><td>pennylane</td><td>Python</td><td>Computação Quântica</td><td class="num">9</td><td class="num">2</td><td class="proj">Dissertation; thing</td></tr>
+<tr data-cat="Computação Quântica"><td>sympy</td><td>Python</td><td>Computação Quântica</td><td class="num">7</td><td class="num">1</td><td class="proj">Dissertation</td></tr>
+<tr data-cat="Computação Quântica"><td>qiskit</td><td>Python</td><td>Computação Quântica</td><td class="num">5</td><td class="num">1</td><td class="proj">Dissertation</td></tr>
+<tr data-cat="Computação Quântica"><td>qutip</td><td>Python</td><td>Computação Quântica</td><td class="num">2</td><td class="num">1</td><td class="proj">Dissertation</td></tr>
+<tr data-cat="Áudio &amp; Voz"><td>ffmpeg-python</td><td>Python</td><td>Áudio &amp; Voz</td><td class="num">8</td><td class="num">7</td><td class="proj">Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py; Downloads/vision.py; Downloads/vision_fixed.py</td></tr>
+<tr data-cat="Áudio &amp; Voz"><td>librosa</td><td>Python</td><td>Áudio &amp; Voz</td><td class="num">3</td><td class="num">1</td><td class="proj">echo</td></tr>
+<tr data-cat="Visualização"><td>matplotlib</td><td>Python</td><td>Visualização</td><td class="num">129</td><td class="num">25</td><td class="proj">DS_example; Dissertation; Irisdb; Music; Pictures/Wallpapers; Time-benchmark</td></tr>
+<tr data-cat="Visualização"><td>seaborn</td><td>Python</td><td>Visualização</td><td class="num">19</td><td class="num">11</td><td class="proj">DS_example; Irisdb; TEMPO IPP; a; arquivos; data_scientist</td></tr>
+<tr data-cat="Visualização"><td>plotly</td><td>Python</td><td>Visualização</td><td class="num">7</td><td class="num">5</td><td class="proj">AgentVanna; Pictures/Wallpapers; arquivos; stachelski; wpp</td></tr>
+<tr data-cat="Visualização"><td>rich</td><td>Python</td><td>Visualização</td><td class="num">4</td><td class="num">1</td><td class="proj">content</td></tr>
+<tr data-cat="Visualização"><td>ipywidgets</td><td>Python</td><td>Visualização</td><td class="num">3</td><td class="num">1</td><td class="proj">Dissertation</td></tr>
+<tr data-cat="Visualização"><td>matplotlib (toolkits)</td><td>Python</td><td>Visualização</td><td class="num">2</td><td class="num">1</td><td class="proj">data_scientist</td></tr>
+<tr data-cat="Testes &amp; Qualidade"><td>pytest</td><td>Python</td><td>Testes &amp; Qualidade</td><td class="num">236</td><td class="num">27</td><td class="proj">AgentVanna; HISTORY; Irisdb; TEMPO IPP; V_M; best state of reasoning</td></tr>
+<tr data-cat="Testes &amp; Qualidade"><td>astroid</td><td>Python</td><td>Testes &amp; Qualidade</td><td class="num">7</td><td class="num">1</td><td class="proj">TEMPO IPP</td></tr>
+<tr data-cat="Testes &amp; Qualidade"><td>pylint</td><td>Python</td><td>Testes &amp; Qualidade</td><td class="num">6</td><td class="num">1</td><td class="proj">TEMPO IPP</td></tr>
+<tr data-cat="Testes &amp; Qualidade"><td>pluggy</td><td>Python</td><td>Testes &amp; Qualidade</td><td class="num">3</td><td class="num">2</td><td class="proj">TEMPO IPP; teste</td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>@testing-library/jest-dom</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>@testing-library/react</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>@types/node</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>@types/react</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>@types/react-dom</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>@vitejs/plugin-react</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>autoprefixer</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>axios</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>clsx</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>eslint</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>eslint-plugin-react-hooks</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>postcss</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>react</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>react-dom</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>react-router-dom</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>tailwindcss</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>typescript</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>vite</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Frontend (JS/TS)"><td>vitest</td><td>JavaScript/TypeScript</td><td>Frontend (JS/TS)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Utilitários"><td>python-dotenv</td><td>Python</td><td>Utilitários</td><td class="num">221</td><td class="num">26</td><td class="proj">AgentVanna; AgenteApi; Downloads/vision (1).py; Downloads/vision (2).py; Downloads/vision (3).py; Downloads/vision (4).py</td></tr>
+<tr data-cat="Utilitários"><td>tqdm</td><td>Python</td><td>Utilitários</td><td class="num">103</td><td class="num">7</td><td class="proj">best state of reasoning; brf; brf-seopedro-chat-integration; content; hsmart-infra; release_de_segunda</td></tr>
+<tr data-cat="Utilitários"><td>python-slugify</td><td>Python</td><td>Utilitários</td><td class="num">26</td><td class="num">2</td><td class="proj">V_M; v e m backup main</td></tr>
+<tr data-cat="Utilitários"><td>pyyaml</td><td>Python</td><td>Utilitários</td><td class="num">22</td><td class="num">9</td><td class="proj">HISTORY; TEMPO IPP; Video-Emotion-Analysis-System; infra_info_scrap; model-swine-counter; nidavellir</td></tr>
+<tr data-cat="Utilitários"><td>python-dateutil</td><td>Python</td><td>Utilitários</td><td class="num">11</td><td class="num">5</td><td class="proj">Moon; TEMPO IPP; brf-iago-ia-orquestrador; brf-seopedro-chat-integration; teste</td></tr>
+<tr data-cat="Utilitários"><td>unidecode</td><td>Python</td><td>Utilitários</td><td class="num">11</td><td class="num">4</td><td class="proj">brf; brf-seopedro-chat-integration_old; hotrag; hsmart_pipeline</td></tr>
+<tr data-cat="Utilitários"><td>ipython</td><td>Python</td><td>Utilitários</td><td class="num">3</td><td class="num">1</td><td class="proj">Dissertation</td></tr>
+<tr data-cat="Utilitários"><td>cookiecutter</td><td>Python</td><td>Utilitários</td><td class="num">2</td><td class="num">1</td><td class="proj">TEMPO IPP</td></tr>
+<tr data-cat="Utilitários"><td>pendulum</td><td>Python</td><td>Utilitários</td><td class="num">2</td><td class="num">1</td><td class="proj">old</td></tr>
+<tr data-cat="Utilitários"><td>qrcode</td><td>Python</td><td>Utilitários</td><td class="num">2</td><td class="num">1</td><td class="proj">V_M</td></tr>
+<tr data-cat="Outras (Python)"><td>anthropic</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">totvs</td></tr>
+<tr data-cat="Outras (Python)"><td>asyncpg</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Outras (Python)"><td>flask_opencv_streamer</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">Video-Emotion-Analysis-System</td></tr>
+<tr data-cat="Outras (Python)"><td>mcp</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">totvs</td></tr>
+<tr data-cat="Outras (Python)"><td>onnx</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">oink-guardian-iot</td></tr>
+<tr data-cat="Outras (Python)"><td>onnxruntime</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">oink-guardian-iot</td></tr>
+<tr data-cat="Outras (Python)"><td>orjson</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Outras (Python)"><td>pptx</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Outras (Python)"><td>pytz</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">2</td><td class="proj">release_de_segunda; release_prd</td></tr>
+<tr data-cat="Outras (Python)"><td>shapely</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">oink-guardian-iot</td></tr>
+<tr data-cat="Outras (Python)"><td>sqlglot</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">1</td><td class="proj">brf-iago-ia-orquestrador</td></tr>
+<tr data-cat="Outras (Python)"><td>striprtf</td><td>Python</td><td>Outras (Python)</td><td class="num">2</td><td class="num">2</td><td class="proj">tot; totvs</td></tr>
+<tr data-cat="Outras (requirements)"><td>aiofiles</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>azure-identity</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>azure-keyvault-secrets</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">11</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>black</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">17</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>cloudpickle</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>contourpy</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>coverage</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>cycler</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>databricks-connect</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>debugpy</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>elasticsearch-dsl</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">7</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>flake8</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">13</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>fonttools</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>fsspec</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>git+https://github.com/projetaai/kedro-projetaai.git@develop</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>git+https://github.com/projetaai/projetaai-azure.git@removing_not_necessary_function</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>hdfs</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>ipdb</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>ipykernel</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>isort</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>jinja2</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>jsonlines</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">7</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>jsonschema</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">6</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>jupyter</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>jupyterlab</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>kedro-viz</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>kiwisolver</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>mongomock</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">6</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>mypy</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">9</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>opentelemetry-api</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">9</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>opentelemetry-exporter-prometheus</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">9</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>opentelemetry-instrumentation-fastapi</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">7</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>opentelemetry-instrumentation-requests</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">7</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>opentelemetry-sdk</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">9</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pre-commit</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>psutil</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>psycopg2-binary</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pyarrow</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pygments</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pyjwt</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pyparsing</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pytest-asyncio</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">10</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pytest-cov</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">15</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pytest-json-report</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">6</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pytest-mock</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">10</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pytest-timeout</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">6</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>pytest-xdist</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">6</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>python-json-logger</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">8</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>python-multipart</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">16</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>python-pptx</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">6</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>ragas</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>s3fs</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">4</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>torchvision</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">3</td><td class="proj"></td></tr>
+<tr data-cat="Outras (requirements)"><td>unstructured</td><td>Python</td><td>Outras (requirements)</td><td class="num">—</td><td class="num">5</td><td class="proj"></td></tr></tbody></table></div>
+<p class="note">“Arquivos” = nº de arquivos .py que importam a biblioteca (— quando ela aparece só em requirements/package.json). Dados extraídos automaticamente de 6.818 arquivos Python, 254 manifestos de dependências e 165 Dockerfiles.</p>
+</div></section>
+
+<footer>Gerado automaticamente a partir do histórico de código desta máquina · nov/2026</footer>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat'),rows=[...document.querySelectorAll('#tbl tbody tr')];
+function f(){const t=q.value.toLowerCase(),c=cat.value;
+rows.forEach(r=>{const ok=(!c||r.dataset.cat===c)&&(!t||r.textContent.toLowerCase().includes(t));r.style.display=ok?'':'none';});}
+q.addEventListener('input',f);cat.addEventListener('change',f);
+</script>
+</body></html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Currículo — Vitor Schultz</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;color:#1a1a1a;background:#f4f4f4;line-height:1.55}
+.page{max-width:820px;margin:24px auto;background:#fff;padding:48px 56px;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+h1{font-size:2rem;letter-spacing:.5px}
+.sub{color:#2563eb;font-size:1.05rem;margin:2px 0 8px;font-family:system-ui,sans-serif}
+.contact{font-size:.9rem;color:#555;font-family:system-ui,sans-serif}
+.contact a{color:#2563eb;text-decoration:none}
+h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:2px;color:#2563eb;border-bottom:2px solid #2563eb;padding-bottom:4px;margin:28px 0 12px;font-family:system-ui,sans-serif}
+h3{font-size:1rem;font-family:system-ui,sans-serif}
+.item{margin-bottom:14px}
+.meta{color:#666;font-size:.85rem;font-style:italic}
+ul{margin:6px 0 0 20px;font-size:.93rem}
+li{margin-bottom:4px}
+.skills dt{font-weight:700;font-family:system-ui,sans-serif;font-size:.9rem;margin-top:8px}
+.skills dd{margin-left:0;font-size:.9rem;color:#333}
+.ph{background:#fff3cd;padding:0 4px;border-radius:3px}
+@media print{body{background:#fff}.page{box-shadow:none;margin:0;padding:24px}}
+</style></head><body><div class="page">
+
+<h1>Vitor Schultz</h1>
+<p class="sub">Engenheiro de Machine Learning · IA Generativa · MLOps</p>
+<p class="contact">📧 <a href="mailto:xultezz@gmail.com">xultezz@gmail.com</a> ·
+🐙 <a href="https://github.com/schultzvv">github.com/schultzvv</a> ·
+<span class="ph">[telefone]</span> · <span class="ph">[cidade/UF]</span> · <span class="ph">[LinkedIn]</span></p>
+
+<h2>Resumo</h2>
+<p style="font-size:.95rem">Engenheiro de Machine Learning com formação em Física (mestrado com pesquisa em computação quântica) e atuação ponta a ponta em IA: plataformas de RAG e agentes LLM em produção para grandes empresas (BRF, TOTVS), visão computacional embarcada (YOLO em Jetson Nano), MLOps em Databricks e engenharia de dados. Histórico comprovado nesta máquina: <b>107 projetos</b>, <b>6.818 arquivos Python</b>, <b>165 Dockerfiles</b> e <b>219 bibliotecas</b> de 17 categorias.</p>
+
+<h2>Experiência (projetos registrados)</h2>
+
+<div class="item"><h3>Plataformas de IA Generativa — BRF (via TOTVS) <span class="meta">· consultoria/alocação</span></h3>
+<ul>
+<li><b>Seo Pedro</b>: plataforma RAG conversacional em microsserviços (ingestão, retrieval, avaliação) com roteamento multi-collection, reranking por votação, memória de conversa e avaliação automática (ROUGE); stack FastAPI, LangChain/LangGraph, Elasticsearch, Qdrant, Redis, MongoDB, MinIO, observabilidade com OpenTelemetry + Prometheus + Grafana; releases containerizados via GHCR.</li>
+<li><b>Iago</b>: orquestrador de agentes de IA com API FastAPI.</li>
+<li><b>Curadoria</b>: API de curadoria de conteúdo com serviços de sincronização.</li>
+</ul></div>
+
+<div class="item"><h3>Sistemas multi-agente e extração de documentos</h3>
+<ul>
+<li><b>HSmart</b>: sistema multi-agente com geração automática de agentes, supervisor, otimização de queries e auditoria (Agno, Qdrant, MinIO).</li>
+<li><b>Moon / Contrato</b>: extração estruturada de contratos combinando OCR, extratores determinísticos, motor de regras e LLM (Gemini) com chain-of-thought, relatórios e SLA.</li>
+<li><b>AgentVanna / Vanna-IoT</b>: agentes text-to-SQL multi-banco com suíte de testes.</li>
+<li><b>SolicitAI / Motor de triagem</b> (TOTVS): serviços de IA para triagem de solicitações.</li>
+</ul></div>
+
+<div class="item"><h3>Visão computacional & Edge AI</h3>
+<ul>
+<li>Treinamento e deploy de modelos YOLO (detecção, pose, segmentação); exportação ONNX/TensorRT e inferência em Jetson Nano.</li>
+<li><b>Oink Guardian</b>: contador de suínos em edge integrado a IoT via MQTT (Mosquitto/paho).</li>
+<li>Reconhecimento facial e análise de emoções em vídeo (DeepFace, face-recognition); OCR multi-engine (Tesseract, EasyOCR, PaddleOCR).</li>
+</ul></div>
+
+<div class="item"><h3>MLOps, dados & backend</h3>
+<ul>
+<li>Templates MLOps em <b>Databricks</b> (Asset Bundles, arquitetura medalhão bronze/silver/gold, MLflow, feature store, Pandera) e scaffolding com Cookiecutter.</li>
+<li>Pipelines <b>Airflow</b> (ETL, integração AWS SQS) e projetos Kedro/PySpark.</li>
+<li><b>Oink API</b>: backend Flask com JWT, RBAC e dezenas de rotas de domínio.</li>
+<li>Benchmarks de séries temporais (Prophet, statsmodels, ML clássico).</li>
+</ul></div>
+
+<h2>Formação</h2>
+<div class="item"><h3>Mestrado em Física — <span class="ph">[universidade]</span> <span class="meta">· <span class="ph">[ano início–fim]</span></span></h3>
+<ul><li>Dissertação: simulação de sistemas quânticos abertos — canais quânticos (mapas de Kraus), dinâmica markoviana e não-markoviana, coerência quântica; validação com algoritmos quânticos variacionais (Qiskit, PennyLane, QuTiP).</li></ul></div>
+<div class="item"><h3><span class="ph">[Graduação — curso e universidade]</span> <span class="meta">· <span class="ph">[ano]</span></span></h3></div>
+
+<h2>Competências técnicas</h2>
+<dl class="skills">
+<dt>IA Generativa & LLMs</dt><dd>LangChain, LangGraph, LangSmith, Agno, Vanna, LlamaIndex, OpenAI, Google Gemini / Vertex AI, IBM Watson, RAG, embeddings (sentence-transformers), Qdrant, ChromaDB, Elasticsearch, Ollama, avaliação de LLMs (ROUGE)</dd>
+<dt>Machine Learning</dt><dd>scikit-learn, PyTorch, Transformers, XGBoost, Prophet, statsmodels, SHAP, MLflow, Feast, NLTK</dd>
+<dt>Visão Computacional</dt><dd>Ultralytics YOLO, OpenCV, ONNX, TensorRT, Jetson (CUDA), DeepFace, OCR (Tesseract/EasyOCR/PaddleOCR)</dd>
+<dt>Dados & ETL</dt><dd>pandas, PySpark, Databricks, Airflow, Kedro, Pandera, scraping (Playwright, BeautifulSoup), PyMuPDF/PyPDF2</dd>
+<dt>Backend & APIs</dt><dd>FastAPI, Flask (JWT/RBAC), Pydantic, SQLAlchemy, async (httpx, aiohttp, asyncio), Streamlit, Swagger</dd>
+<dt>Bancos & Mensageria</dt><dd>MongoDB (pymongo/beanie/motor), PostgreSQL, MySQL, Redis, Elasticsearch, MinIO (S3), MQTT</dd>
+<dt>DevOps & MLOps</dt><dd>Docker e Docker Compose (165 Dockerfiles no histórico), CI/CD com GitHub Actions/GHCR, Prometheus, Grafana, OpenTelemetry, SonarQube, nginx</dd>
+<dt>Cloud</dt><dd>GCP (Gemini, Vertex AI, Cloud Functions), AWS (boto3, SQS, S3), Azure (Key Vault, Identity), IBM Cloud</dd>
+<dt>Computação Quântica</dt><dd>Qiskit, PennyLane, QuTiP, SymPy</dd>
+<dt>Linguagens</dt><dd>Python (avançado), SQL, Bash, JavaScript/TypeScript + React (básico)</dd>
+</dl>
+
+<h2>Idiomas</h2>
+<p style="font-size:.93rem">Português (nativo) · Inglês <span class="ph">[nível]</span></p>
+
+<p class="meta" style="margin-top:24px">Os campos destacados em <span class="ph">amarelo</span> são placeholders — preencha com seus dados. Gerado a partir da varredura completa do histórico de código desta máquina em nov/2026.</p>
+</div></body></html>
