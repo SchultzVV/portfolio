@@ -2,9 +2,9 @@
 
 **Engenheiro de Machine Learning · IA Generativa · MLOps**
 
-📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Currículo](curriculo.html) · 📐 [Fontes LaTeX](curriculo/) · 🌐 [Site do portfólio](index.html) · 🇺🇸 [English version](README.md)
+📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Currículo (PDF)](curriculo/tex/last.pdf) · 📐 [Fontes LaTeX](curriculo/) · 🌐 [Site do portfólio](index.html) · 🇺🇸 [English version](README.md)
 
-Da **pesquisa em física quântica** (mestrado — sistemas quânticos abertos simulados com Qiskit, PennyLane e QuTiP) às **plataformas de IA Generativa em produção** para grandes empresas (BRF, TOTVS, Ipiranga). Construo o ciclo completo: ingestão de dados, treino de modelos, sistemas RAG e multi-agente, APIs containerizadas, CI/CD e observabilidade — na nuvem e na borda (Jetson Nano).
+Da **pesquisa em física quântica** (mestrado — sistemas quânticos abertos simulados com Qiskit e PennyLane) às **plataformas de IA Generativa em produção** para grandes empresas (BRF, TOTVS, Ipiranga). Construo o ciclo completo: ingestão de dados, treino de modelos, sistemas RAG e multi-agente, APIs containerizadas, CI/CD e observabilidade — na nuvem e na borda (Jetson Nano).
 
 Tudo abaixo foi extraído do **histórico real de código**: varredura completa desta máquina (6.818 arquivos Python, 165 Dockerfiles, 150 compose, 254 manifestos de dependências, 107 projetos) cruzada com a API do GitHub (68 repositórios, 2021–2026).
 
@@ -55,7 +55,7 @@ Ultralytics **YOLO** (detecção, pose, segmentação, classificação) · OpenC
 - **IBM Cloud**: watsonx, COS
 
 ### Computação Quântica
-Qiskit (+ Runtime) · PennyLane · QuTiP · SymPy — mapas de Kraus, dinâmica markoviana/não-markoviana, coerência e distâncias quânticas, algoritmos quânticos variacionais
+Qiskit (+ Runtime) · PennyLane · SymPy — mapas de Kraus, dinâmica markoviana/não-markoviana, coerência e distâncias quânticas, algoritmos quânticos variacionais
 
 ---
 
@@ -128,7 +128,7 @@ feature branch → checks de PR (lint, testes, CodeQL) → merge em dev/qas/main
 | **Info Scrap** | Inteligência de e-commerce: scraping Playwright + detecção YOLO + OCR atrás de uma API | Playwright, YOLO, OCR, FastAPI |
 | **hotrag / hsmart_pipeline** | Pipelines RAG self-hosted publicados no GHCR | FastAPI, Qdrant, GHCR |
 | **Echo** | Processamento de voz: captura, filtros, embeddings, autoencoder, vocoder | PyTorch, Librosa |
-| **Dissertação** | Sistemas quânticos abertos: mapas de Kraus, dinâmica (não-)markoviana, coerência; validação com VQAs | Qiskit, PennyLane, QuTiP |
+| **Dissertação** | Sistemas quânticos abertos: mapas de Kraus, dinâmica (não-)markoviana, coerência; validação com VQAs | Qiskit, PennyLane |
 | **SolicitAI / Motor de triagem** (TOTVS) | Serviços de IA para triagem de solicitações | LLM, FastAPI, Docker |
 | **Modelos Ipiranga** | Modelos de demanda/previsão/segmentação com CI no Azure DevOps | PySpark, sklearn, Azure DevOps |
 | **V_M** | Plataforma full-stack (135 commits): API + front + nginx, CI | FastAPI, React, nginx, Docker |

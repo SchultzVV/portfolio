@@ -39,7 +39,7 @@
 | **llmops** — Experimentos de LLMOps | 2025-01 → 2025-02 | 8 | 1 | `/home/v/Desktop/llmops` | `ddev` | — |
 | **MLOPS** — Estudos de MLOps (época Ipiranga) | 2023-09 → 2024-10 | 3 | 1 | `/home/v/Documents/TEMPO IPP/MLOPS` | `main` | — |
 | **comparissonCSV** — Comparação de CSVs (época Ipiranga) | 2024-09 → 2024-10 | 3 | 1 | `/home/v/Documents/TEMPO IPP/comparissonCSV` | `main` | — |
-| **Dissertation** — Dissertação de mestrado — sistemas quânticos abertos (Qiskit/PennyLane/QuTiP) | 2023-08 → 2023-10 | 33 | 1 | `/home/v/Dissertation` | `main` | 19 arq. |
+| **Dissertation** — Dissertação de mestrado — sistemas quânticos abertos (Qiskit/PennyLane) | 2023-08 → 2023-10 | 33 | 1 | `/home/v/Dissertation` | `main` | 19 arq. |
 | **Fortran** — Códigos Fortran (física computacional, graduação/mestrado) | 2022-11 → 2023-01 | 22 | 1 | `/home/v/Documents/Fortran` | `main` | — |
 
 

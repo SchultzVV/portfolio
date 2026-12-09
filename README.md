@@ -2,9 +2,9 @@
 
 **Machine Learning Engineer · Generative AI · MLOps**
 
-📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Resume](_eng/resume.html) · 📐 [LaTeX sources](curriculo/) · 🌐 [Portfolio site](_eng/index.html) · 🇧🇷 [Versão em português](README.pt-BR.md)
+📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Resume (PDF)](curriculo/tex/last.pdf) · 📐 [LaTeX sources](curriculo/) · 🌐 [Portfolio site](_eng/index.html) · 🇧🇷 [Versão em português](README.pt-BR.md)
 
-From **quantum physics research** (MSc — open quantum systems simulated with Qiskit, PennyLane and QuTiP) to **production-grade Generative AI platforms** for large enterprises (BRF, TOTVS, Ipiranga). I build the whole lifecycle: data ingestion, model training, RAG and multi-agent systems, containerized APIs, CI/CD and observability — on cloud and on the edge (Jetson Nano).
+From **quantum physics research** (MSc — open quantum systems simulated with Qiskit and PennyLane) to **production-grade Generative AI platforms** for large enterprises (BRF, TOTVS, Ipiranga). I build the whole lifecycle: data ingestion, model training, RAG and multi-agent systems, containerized APIs, CI/CD and observability — on cloud and on the edge (Jetson Nano).
 
 Everything below was extracted from the **real code history**: a full scan of this machine (6,818 Python files, 165 Dockerfiles, 150 compose files, 254 dependency manifests, 107 projects) cross-referenced with the GitHub API (68 repositories, 2021–2026).
 
@@ -55,7 +55,7 @@ Ultralytics **YOLO** (detection, pose, segmentation, classification) · OpenCV �
 - **IBM Cloud**: watsonx, COS
 
 ### Quantum Computing
-Qiskit (+ Runtime) · PennyLane · QuTiP · SymPy — Kraus maps, Markovian/non-Markovian dynamics, quantum coherence and distance measures, variational quantum algorithms
+Qiskit (+ Runtime) · PennyLane · SymPy — Kraus maps, Markovian/non-Markovian dynamics, quantum coherence and distance measures, variational quantum algorithms
 
 ---
 
@@ -128,7 +128,7 @@ feature branch → PR checks (lint, tests, CodeQL) → merge to dev/qas/main
 | **Info Scrap** | E-commerce intelligence: Playwright scraping + YOLO detection + OCR behind an API | Playwright, YOLO, OCR, FastAPI |
 | **hotrag / hsmart_pipeline** | Self-hosted RAG pipelines shipped to GHCR | FastAPI, Qdrant, GHCR |
 | **Echo** | Voice processing: capture, filters, embeddings, autoencoder, vocoder | PyTorch, Librosa |
-| **Dissertation** | Open quantum systems: Kraus maps, (non-)Markovian dynamics, coherence; VQA validation | Qiskit, PennyLane, QuTiP |
+| **Dissertation** | Open quantum systems: Kraus maps, (non-)Markovian dynamics, coherence; VQA validation | Qiskit, PennyLane |
 | **SolicitAI / Triage engine** (TOTVS) | AI services for request triage | LLM, FastAPI, Docker |
 | **Ipiranga models** | Demand/forecast/segmentation models with Azure DevOps CI | PySpark, sklearn, Azure DevOps |
 | **V_M** | Full-stack platform (135 commits): API + front + nginx, CI | FastAPI, React, nginx, Docker |
@@ -396,10 +396,14 @@ Professional work also lives on **brf-sa** (GitHub), **TOTVS** and **ipiranga-da
 ## 📐 Resume — LaTeX sources
 
 The `.tex` sources and compiled PDFs live in [`curriculo/`](curriculo/). Current
-version: [`curriculo/tex/last.pdf`](curriculo/tex/last.pdf) (29 Sep 2026), built
-from `curriculo/tex/last.tex` with XeLaTeX (`make -C curriculo`). Includes the
-PT-BR variant, a short agent-focused variant, the long-form version and the
-previous snapshots.
+version: [`curriculo/tex/last.pdf`](curriculo/tex/last.pdf) (9 Dec 2026) —
+*Senior Machine Learning Engineer | M.Sc. in Quantum Information Theory*: the
+M.Sc. dissertation (simulation of quantum channels with variational quantum
+state preparation) and the quantum stack (Qiskit, PennyLane + PyTorch) now lead,
+ahead of the professional experience. Source: `curriculo/tex/last.tex`
+(XeLaTeX, `make -C curriculo`). The folder also keeps the previous GenAI-focused
+version (`last_foodchain`), the PT-BR variant, a short agent-focused variant,
+the long-form version and older snapshots.
 
 ---
 
