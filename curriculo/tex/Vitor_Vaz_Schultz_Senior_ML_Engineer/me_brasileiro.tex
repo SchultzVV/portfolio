@@ -1,0 +1,178 @@
+\documentclass[]{deedy-resume-reversed}
+\usepackage[margin=0.55in, top=0.55in, bottom=0.55in]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\usepackage[normalem]{ulem}
+\usepackage{tabularx}
+
+\renewcommand{\namesection}[2]{%
+  \begin{center}
+    \Large \bfseries #1
+    \vspace{1pt}\\
+    \small #2
+  \end{center}
+  \vspace{-10pt}
+}
+
+\renewcommand{\baselinestretch}{0.92}
+\small
+\providecommand{\sectionsep}{\vspace{6pt}}
+
+\makeatletter
+\providecommand{\runsubsection}[1]{\vspace{2pt}\noindent\textbf{#1}}
+\providecommand{\descript}[1]{\hfill\textit{#1}\par\vspace{-2pt}}
+
+\renewcommand{\section}[1]{%
+  \vspace{6pt}
+  {\fontsize{11}{13}\selectfont\bfseries\scshape #1}%
+  \par\vspace{3pt}
+}
+
+\renewcommand{\subsection}[1]{%
+  \vspace{4pt}
+  {\fontsize{9.5}{11}\selectfont\bfseries\uline{#1}}%
+  \par\vspace{2pt}
+}
+\makeatother
+
+\renewcommand{\runsubsection}[1]{%
+  \vspace{2pt}
+  \noindent{\fontsize{11}{11}\selectfont\bfseries\underline{#1}}
+}
+
+\begin{document}
+
+\namesection{Vítor Vaz Schultz}{
+\href{mailto:vitorvazschultz@gmail.com}{vitorvazschultz@gmail.com} \,|\, 
+\href{tel:+5555996941986}{+55 55 99694 1986} \\
+\href{https://github.com/SchultzVV}{github.com/SchultzVV} \,|\, 
+\href{https://linkedin.com/in/vitor-vaz-schultz}{linkedin.com/in/vitor-vaz-schultz}
+}
+
+\begin{center}
+{\fontsize{11}{13}\selectfont\bfseries\scshape Resumo}
+\end{center}
+
+Engenheiro de Machine Learning Sênior com Mestrado em Física (Teoria da Informação Quântica) e mais de 5 anos de experiência. Especialista em MLOps, pipelines de CI/CD e arquiteturas cloud-native em \textbf{Azure}, \textbf{AWS} e \textbf{GCP}. Hábil no design de sistemas de IA escaláveis, com forte foco em \textbf{LangChain}, \textbf{LangGraph}, \textbf{pipelines RAG} e stacks de observabilidade (\textbf{ElasticSearch}, \textbf{Prometheus}, \textbf{Grafana}, \textbf{OpenTelemetry}). Ampla experiência na construção de serviços de ML em nível de produção utilizando Docker, FastAPI e Databricks, aplicando princípios SOLID e arquitetura limpa para garantir manutenibilidade e robustez.
+
+\vspace{0pt}
+
+\begin{minipage}[t]{0.48\textwidth}
+\vspace{0pt}
+
+\section{Experiência Profissional}
+
+\runsubsection{CWI Software (Cliente: Xertica)}
+\descript{| Engenheiro de Machine Learning Sênior}
+\location{Mar 2026 – Presente | Remoto / São Leopoldo - RS}
+\vspace{2mm}
+\begin{tightemize}
+\item Desenvolvimento de integrações com o Sistema de Licenciamento Ambiental (SLA) utilizando arquiteturas baseadas em agentes.
+\item Utilização de \textbf{Google Cloud Platform (GCP)} e \textbf{Cloud Run} para deploy.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Capgemini (Cliente: Vivo)}
+\descript{| Consultor de Soluções Sênior (Nível III)}
+\location{Jul 2025 – Mar 2026 | Remoto}
+\begin{tightemize}
+\item Desenvolvimento de templates padronizados de APIs em \textbf{GCP (Cloud Run)} dentro do time de MLOps.
+\item Liderança na migração de modelos legados para ambientes distribuídos usando \textbf{PySpark} no \textbf{Databricks}.
+\item Refinamento de regras de negócio para modelos em produção.
+\item Estruturação de benchmarks para \textbf{Observabilidade}, \textbf{Telemetria} e \textbf{Treinamento Contínuo}.
+\item Foco em escalabilidade, governança e performance operacional.
+\end{tightemize}
+\sectionsep
+
+\section{Experiência Profissional}
+
+\runsubsection{GATEWARE (Cliente: MBRF)}
+\descript{| Engenheiro de ML \& Desenvolvedor}
+\location{Mai 2025 – Dez 2025 | Remoto / Brasil}
+\begin{tightemize}
+\item Projetou e implantou um \textbf{chatbot baseado em RAG pronto para produção} utilizando \textbf{LangChain}, \textbf{LangGraph}, \textbf{Agno}, \textbf{OpenAI} e \textbf{Google Gemini}.
+\item Construção de uma stack modular e containerizada com \textbf{FastAPI}, \textbf{Redis}, \textbf{MongoDB} e integrações com Watson.
+\item Desenvolvimento de pipelines RAG com monitoramento via \textbf{ElasticSearch}.
+\item Aplicação de princípios SOLID e separação clara de responsabilidades.
+\end{tightemize}
+
+\sectionsep
+
+\runsubsection{IoT Analytics (Cliente: Ipiranga)}
+\descript{| Engenheiro de Machine Learning}
+\location{Nov 2023 – Mai 2025 | Remoto}
+\begin{tightemize}
+\item Manutenção de pipelines em \textbf{PySpark} e conversão de notebooks em código estruturado seguindo \textbf{SOLID}.
+\item Otimização de pipelines Kedro utilizando \textbf{Docker} e integração com serviços \textbf{Azure}.
+\item Refatoração e produtização de 7 modelos legados com \textbf{PySpark}, \textbf{CI/CD} e \textbf{Databricks}.
+\item Implementação de execução contínua e agendamento automatizado de modelos.
+\end{tightemize}
+
+\sectionsep
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\vspace{0pt}
+
+\section{Formação Acadêmica}
+
+\runsubsection{Universidade Federal de Santa Maria}
+\descript{| Mestrado em Física (Teoria da Informação Quântica), 2021–2023}
+\descript{| Bacharelado em Física, 2015–2021}
+
+\sectionsep
+
+\runsubsection{IoT Analytics}
+\descript{| Engenheiro de Machine Learning}
+\location{Fev 2022 – Jun 2023 | Remoto}
+\begin{tightemize}
+\item Treinamento de modelos \textbf{YOLOv5} para detecção de campos em documentos (CNH, RG, CPF).
+\item Construção de pipelines de churn utilizando \textbf{AWS (S3, EC2, SageMaker)}.
+\item Deploy de endpoints de inferência e gerenciamento de recursos no \textbf{SageMaker}.
+\item Desenvolvimento de modelos de previsão com \textbf{Prophet} e \textbf{ARIMA}.
+\item Implementação de Regex e contribuição em PoCs com \textbf{Docker}, \textbf{AWS} e \textbf{SageMaker}.
+\end{tightemize}
+
+\sectionsep
+
+\runsubsection{GETTER - Amplified Industry}
+\descript{| Engenheiro de Visão Computacional e Machine Learning}
+\location{Out 2021 – Fev 2022 | Remoto}
+\begin{tightemize}
+\item Desenvolvimento de algoritmos de visão computacional para aplicações de Indústria 4.0.
+\item Desenvolvimento de modelos com \textbf{PyTorch}.
+\item Implementação de pipelines de visão computacional com \textbf{OpenCV}.
+\end{tightemize}
+
+\sectionsep
+\section{Competências}
+
+\renewcommand{\arraystretch}{1.1}
+
+\begin{tabularx}{\linewidth}{p{3.2cm} X}
+
+\textbf{Linguagens} & Python, SQL, Bash, Linux \\
+
+\textbf{ML / Dados} & PySpark, Scikit-learn, XGBoost, Feature Stores, MLflow, SageMaker, Kedro, Databricks \\
+
+\textbf{LLMs \& Agentes} & LangChain, LangGraph, Agno, Hugging Face, Qdrant, RAG, OpenAI API, Gemini \\
+
+\textbf{DevOps} & Docker, CI/CD, Makefile, Git, MinIO, DevContainers, IaC \\
+
+\textbf{Observabilidade} & ElasticSearch, Prometheus, Grafana, OpenTelemetry, Kibana \\
+
+\textbf{Visão Computacional} & YOLOv8, OpenCV, DeepFace, MQTT \\
+
+\textbf{Cloud \& Infra} & AWS (Bedrock, SageMaker, Lambda, S3), Azure, GCP, Microsserviços, APIs em tempo real \\
+
+\end{tabularx}
+
+\section{Idiomas}
+Inglês C1 \textbullet{} Português (nativo)
+\sectionsep
+
+\end{minipage}
+
+\end{document}

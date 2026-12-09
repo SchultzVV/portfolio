@@ -2,7 +2,7 @@
 
 **Engenheiro de Machine Learning · IA Generativa · MLOps**
 
-📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Currículo](curriculo.html) · 🌐 [Site do portfólio](index.html) · 🇺🇸 [English version](README.md)
+📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Currículo](curriculo.html) · 📐 [Fontes LaTeX](curriculo/) · 🌐 [Site do portfólio](index.html) · 🇺🇸 [English version](README.md)
 
 Da **pesquisa em física quântica** (mestrado — sistemas quânticos abertos simulados com Qiskit, PennyLane e QuTiP) às **plataformas de IA Generativa em produção** para grandes empresas (BRF, TOTVS, Ipiranga). Construo o ciclo completo: ingestão de dados, treino de modelos, sistemas RAG e multi-agente, APIs containerizadas, CI/CD e observabilidade — na nuvem e na borda (Jetson Nano).
 

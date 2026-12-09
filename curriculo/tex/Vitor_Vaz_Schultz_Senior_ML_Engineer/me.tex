@@ -1,0 +1,173 @@
+\documentclass[]{deedy-resume-reversed}
+\usepackage[margin=0.55in, top=0.55in, bottom=0.55in]{geometry} % tighter margins
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{} % keeps style as requested (no extra footer)
+
+% --- Reduce size of name and contacts (compact look) ---
+\renewcommand{\namesection}[2]{%
+  \begin{center}
+    \Large \bfseries #1 % smaller than Huge
+    \vspace{1pt}\\
+    \small #2 % smaller contacts
+  \end{center}
+  \vspace{-10pt} % pulls content up
+}
+
+% --- Compact general spacing ---
+\renewcommand{\baselinestretch}{0.96} % slightly tighter line spacing
+\small % reduce main text size (still readable)
+\providecommand{\sectionsep}{\vspace{6pt}} % spacing between sections
+
+% tightemize compact (applies to lists)
+% \provideenvironment{tightemize}{%
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}{%
+\end{itemize}
+
+% reduce spacing between runsubsection / descriptions if template uses these commands
+\makeatletter
+\providecommand{\runsubsection}[1]{\vspace{2pt}\noindent\textbf{#1}}
+\providecommand{\descript}[1]{\hfill\textit{#1}\par\vspace{-2pt}}
+\makeatother
+
+\begin{document}
+
+\namesection{Vítor Vaz Schultz}{
+\href{mailto:vitorvazschultz@gmail.com}{vitorvazschultz@gmail.com} \,|\, 
+\href{tel:+5555996941986}{+55 55 99694 1986} \\
+\href{https://github.com/SchultzVV}{github.com/SchultzVV} \,|\, 
+\href{https://linkedin.com/in/vitor-vaz-schultz}{linkedin.com/in/vitor-vaz-schultz}
+}
+
+\vspace{0pt}
+\begin{minipage}[t]{0.62\textwidth}
+\section{Summary} Senior Machine Learning Engineer with a Master's in Physics (Quantum Information Theory) and 5+ years of experience, combining strong mathematical foundations with advanced data science expertise. Expert in MLOps, CI/CD, and cloud-native architectures across \textbf{Azure}, \textbf{AWS}, and \textbf{GCP}. Experienced in designing and deploying scalable AI systems, including \textbf{time-series forecasting models} (currently for Vivo), \textbf{recommendation systems}, and personalization pipelines. Strong background in exploratory data analysis, feature engineering, and model optimization, with hands-on expertise in \textbf{Python}, \textbf{PyTorch}, Docker, FastAPI, and Databricks. Specialized in \textbf{RAG architectures}, LangChain/LangGraph agentic systems, and observability stacks (\textbf{ElasticSearch}, \textbf{Prometheus}, \textbf{Grafana}, \textbf{OpenTelemetry}), applying clean architecture and SOLID principles to build robust, production-grade ML services. \sectionsep
+% \section{Summary}
+% Senior Machine Learning Engineer with a Master's in Physics (Quantum Information Theory) and 5+ years of experience. Expert in MLOps, CI/CD, and cloud-native architectures across \textbf{Azure}, \textbf{AWS}, and \textbf{GCP}. Strong data science background, currently building \textbf{time-series forecasting models}, with experience in \textbf{recommendation systems} and personalization. Skilled in designing scalable AI systems using \textbf{Python}, \textbf{PyTorch}, \textbf{Docker}, \textbf{FastAPI}, and Databricks, specializing in \textbf{RAG pipelines} and observability stacks (\textbf{ElasticSearch}, \textbf{Prometheus}, \textbf{Grafana}, \textbf{OpenTelemetry}), applying clean architecture and SOLID principles.
+% \sectionsep
+
+\section{Experience}
+
+\runsubsection{Capgemini (Client: Vivo)}
+\descript{| Senior MLOps Engineer (External Consultant)}
+\location{Jul 2025 – Mar | Remote / São Paulo, Brazil}
+\vspace{2mm}
+\begin{tightemize}
+\item Maintained and optimized CI/CD workflows using \textbf{Azure DevOps}, \textbf{Azure Artifacts}, and \textbf{GCP}.
+\item Deployed and monitored infrastructure as code with focus on scalability and reproducibility.
+\item Implemented observability stack using \textbf{ElasticSearch}, \textbf{Prometheus}, \textbf{Grafana}, and \textbf{OpenTelemetry}.
+\item Authored and maintained technical documentation for \textbf{Databricks Asset Bundle}.
+\item Supported versioning and maintenance of project templates for the MLOps team.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{GATEWARE (Client: MBRF)}
+\descript{| ML Engineer \& Chatbot Developer}
+\location{May 2025 – Dec 2025 | Remote / Brazil}
+\begin{tightemize}
+\item Designed and deployed a \textbf{production-ready RAG-based chatbot} using \textbf{LangChain}, \textbf{LangGraph}, \textbf{Agno}, \textbf{OpenAI}, and \textbf{Google Gemini}.
+\item Built a modular, containerized stack with \textbf{FastAPI}, \textbf{Redis}, \textbf{MongoDB} and Watson integrations.
+\item Developed RAG pipelines with monitoring via \textbf{ElasticSearch}.
+\item Applied SOLID principles and clear separation of responsibilities.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{IoT Analytics (Client: Ipiranga)}
+\descript{| MLOps Engineer \& AI Agent Developer}
+\location{Nov 2023 – May 2025 | Remote / Campinas, Brazil}
+\begin{tightemize}
+\item Designed and deployed autonomous \textbf{LLM agents} with memory, planning, and tool usage using \textbf{LangChain}.
+\item Developed \textbf{RAG pipelines} with \textbf{Qdrant}, \textbf{FLAN-T5} and \textbf{Sentence Transformers}.
+\item Integrated multiple LLM providers and optimized orchestration with prompt templates.
+\item Built scalable backend infrastructure with \textbf{Docker Compose}, \textbf{Flask API} and AWS services.
+\item Created dashboards for agent monitoring.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{IoT Analytics}
+\descript{| ML Engineer / Data Scientist}
+\location{Jan 2022 – Jun 2023 | Remote / Campinas, Brazil}
+\begin{tightemize}
+\item Developed customer churn and sales forecasting models.
+\item Automated regex data cleaning and Docker-based PoCs.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Getter Amplified Industry}
+\descript{| ML \& Computer Vision Engineer}
+\location{Oct 2021 – Jan 2022 | Remote / Manaus, Brazil}
+\begin{tightemize}
+\item Built autoencoder models for weld classification.
+\item Developed polygonal image annotation tool.
+\end{tightemize}
+\sectionsep
+
+% Condensed projects to save space (two lines each)
+\section{Projects}
+\runsubsection{Multi-Agent Orchestration System}
+\descript{| LangChain + RAG + SQL tools}
+\noindent Reasoning agents with memory and dynamic tool routing; integrated real-time vector search and hybrid pipelines.\vspace{4pt}
+
+\runsubsection{Computer Vision Counting System}
+\descript{| YOLOv8 + MQTT + Flask + Docker}
+\noindent Real-time counting with fallback strategies and logging.
+\sectionsep
+
+\end{minipage}
+\hspace{0.03\textwidth}
+\begin{minipage}[t]{0.35\textwidth}
+
+\section{Education}
+\subsection{Federal University of Santa Maria}
+\descript{Master in Physics (Quantum Information Theory)}
+\location{Oct 2021 – Oct 2023}
+\descript{Bachelor in Physics}
+\location{Jan 2015 – Oct 2021}
+\sectionsep
+
+\section{Skills}
+\subsection{Languages}
+Python \textbullet{} SQL \textbullet{} Bash
+
+\subsection{ML / Data}
+PySpark \textbullet{} Scikit-learn \textbullet{} XGBoost \textbullet{} Feature Stores \\
+MLflow \textbullet{} SageMaker \textbullet{} Kedro \textbullet{} Databricks
+
+\subsection{LLMs \& Agents}
+LangChain \textbullet{} LangGraph \textbullet{} Agno \\
+Hugging Face \textbullet{} Qdrant \textbullet{} RAG \\
+OpenAI API \textbullet{} Google Gemini
+
+\subsection{DevOps}
+Docker \textbullet{} CI/CD \textbullet{} Makefile \textbullet{} Git \\
+MinIO \textbullet{} VSCode DevContainers \textbullet{} IAC
+\sectionsep
+
+\subsection{Observability}
+ElasticSearch \textbullet{} Prometheus \textbullet{} Grafana \textbullet{} OpenTelemetry
+\sectionsep
+
+\subsection{Computer Vision}
+YOLOv8 \textbullet{} OpenCV \textbullet{} DeepFace \textbullet{} MQTT
+\sectionsep
+
+\subsection{Cloud \& Infra}
+AWS (Bedrock, SageMaker, Lambda, S3) \\
+Azure \textbullet{} GCP \textbullet{} Microservices \textbullet{} Realtime APIs
+\sectionsep
+
+\subsection{Best Practices}
+SOLID \textbullet{} Pytest \textbullet{} Linters (black, mypy, flake8)
+\sectionsep
+
+\section{Languages}
+English \textbullet{} Portuguese (native)
+\sectionsep
+
+\section{Personality}
+Agile \textbullet{} Communicative \textbullet{} Proactive \\
+Teamwork \textbullet{} Mathematical Thinking \textbullet{} Adaptable
+\sectionsep
+
+\end{minipage}
+\end{document}

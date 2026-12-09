@@ -1,0 +1,122 @@
+\documentclass[]{deedy-resume-reversed}
+\usepackage[margin=0.5in, top=0.5in, bottom=0.5in]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+
+\renewcommand{\namesection}[2]{%
+\begin{center}
+\Large \bfseries #1
+\vspace{2pt}\
+\small #2
+\end{center}
+\vspace{-12pt}
+}
+
+\renewcommand{\baselinestretch}{0.94}
+\small
+\providecommand{\sectionsep}{\vspace{4pt}}
+
+\begin{document}
+
+\namesection{Vítor Vaz Schultz}{
+\href{mailto:vitorvazschultz@gmail.com}{[vitorvazschultz@gmail.com](mailto:vitorvazschultz@gmail.com)} ,|,
++55 55 99694 1986 \
+github.com/SchultzVV ,|, linkedin.com/in/vitor-vaz-schultz
+}
+
+\vspace{2pt}
+
+\begin{minipage}[t]{0.62\textwidth}
+
+\section{Summary}
+AI-first Software Engineer with 5+ years building production AI systems. Designs multi-agent workflows where LLMs generate and coordinate implementation through structured context engineering. Strong background in MLOps, RAG systems, and full-stack architectures across AWS, Azure, and GCP.
+
+\sectionsep
+
+\section{Experience}
+
+\runsubsection{AI-First Multi-Agent System}
+\descript{| Personal Project}
+\location{2026 – Present}
+\begin{itemize}
+\item Built multi-agent system (Backend, Frontend, Infra, Tech Lead) for AI-driven development.
+\item Designed shared context layer enabling consistent LLM-generated code across services.
+\item Developed full-stack architecture (Flask, React, Docker) orchestrated via AI workflows.
+\item Implemented Cloudflare tunnels and automation for external service exposure.
+\end{itemize}
+
+\sectionsep
+
+\runsubsection{Capgemini (Vivo)}
+\descript{| Senior Solutions Consultant}
+\location{2025 – Present}
+\begin{itemize}
+\item Built API templates on GCP Cloud Run and standardized ML service deployment.
+\item Migrated legacy pipelines to PySpark (Databricks), improving scalability.
+\item Designed observability and continuous training benchmarks.
+\end{itemize}
+
+\sectionsep
+
+\runsubsection{Gateware (BRF)}
+\descript{| ML Engineer}
+\location{2025}
+\begin{itemize}
+\item Built production RAG chatbot using LangChain, LangGraph, and LLM APIs.
+\item Developed containerized stack (FastAPI, Redis, MongoDB).
+\item Structured codebases for AI-assisted development and maintainability.
+\end{itemize}
+
+\sectionsep
+
+\runsubsection{IoT Analytics (Ipiranga)}
+\descript{| ML / MLOps Engineer}
+\location{2022 – 2025}
+\begin{itemize}
+\item Productionized ML models with PySpark, CI/CD, and Databricks.
+\item Built forecasting and churn models on AWS.
+\item Developed LLM agents and observability pipelines.
+\end{itemize}
+
+\end{minipage}
+\hspace{0.03\textwidth}
+\begin{minipage}[t]{0.35\textwidth}
+
+\section{Education}
+\textbf{M.Sc. Physics (Quantum Information)} \
+Federal University of Santa Maria \
+2021 – 2023
+
+\textbf{B.Sc. Physics} \
+2015 – 2021
+
+\sectionsep
+
+\section{Skills}
+
+\textbf{AI/LLMs:} LangChain, LangGraph, RAG, OpenAI, Gemini
+\textbf{Backend:} Python, FastAPI, Flask, SQL, Redis
+\textbf{Frontend:} React, TypeScript, Vite, Zustand
+\textbf{ML/Data:} PySpark, XGBoost, MLflow, Databricks
+\textbf{DevOps:} Docker, CI/CD, Makefile, Cloudflare
+\textbf{Cloud:} AWS, Azure, GCP
+
+\sectionsep
+
+\section{Highlights}
+
+AI-first engineering mindset
+Multi-agent system design
+Context engineering for LLMs
+Full-stack + infra integration
+
+\sectionsep
+
+\section{Languages}
+English (Fluent) \
+Portuguese (Native)
+
+\end{minipage}
+
+\end{document}

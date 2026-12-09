@@ -1,0 +1,146 @@
+\documentclass[]{deedy-resume-reversed}
+\usepackage[margin=0.55in, top=0.55in, bottom=0.55in]{geometry} 
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{} 
+
+\renewcommand{\namesection}[2]{%
+  \begin{center}
+    \Large \bfseries #1 
+    \vspace{1pt}\\
+    \small #2 
+  \end{center}
+  \vspace{-10pt} 
+}
+
+\renewcommand{\baselinestretch}{0.96} 
+\small 
+\providecommand{\sectionsep}{\vspace{6pt}} 
+
+\makeatletter
+\providecommand{\runsubsection}[1]{\vspace{2pt}\noindent\textbf{#1}}
+\providecommand{\descript}[1]{\hfill\textit{#1}\par\vspace{-2pt}}
+\makeatother
+
+\makeatletter
+\renewcommand{\section}[1]{%
+  \vspace{6pt}
+  {\fontsize{11}{13}\selectfont\bfseries\scshape #1}%
+  \par\vspace{3pt}
+}
+\usepackage[normalem]{ulem}
+
+\renewcommand{\subsection}[1]{%
+  \vspace{4pt}
+  {\fontsize{9.5}{11}\selectfont\bfseries\uline{#1}}%
+  \par\vspace{2pt}
+}
+
+\makeatother
+\renewcommand{\runsubsection}[1]{%
+  \vspace{2pt}
+  \noindent{\fontsize{11}{11}\selectfont\bfseries\underline{#1}}
+}
+\begin{document}
+
+\namesection{Vítor Vaz Schultz}{
+\href{mailto:vitorvazschultz@gmail.com}{vitorvazschultz@gmail.com} \,|\, 
+\href{tel:+5555996941986}{+55 55 99694 1986} \\
+\href{https://github.com/SchultzVV}{github.com/SchultzVV} \,|\, 
+\href{https://linkedin.com/in/vitor-vaz-schultz}{linkedin.com/in/vitor-vaz-schultz}
+}\hspace{}
+\begin{center}
+{\fontsize{11}{13}\selectfont\bfseries\scshape Summary}
+\end{center}
+Senior Machine Learning Engineer with a Master's degree in Physics (Quantum Information Theory) and over 5 years of experience. Specialized in MLOps, CI/CD pipelines, and cloud-native architectures. \textbf{Expert in AI-augmented software development}, leveraging autonomous agents and LLMs to orchestrate complex coding tasks and parallelize agentic functions. Skilled in designing scalable AI systems with a strong focus on \textbf{LangGraph}, \textbf{RAG pipelines}, and observability stacks.
+
+\vspace{0pt}
+\begin{minipage}[t]{0.48\textwidth}
+\vspace{0pt}
+
+\section{Professional Experience}
+
+\runsubsection{CWI Software (Client: Xertica)}
+\descript{| Senior Machine Learning Engineer}
+\location{Mar 2026 – Present | Remote / Brazil}
+\vspace{2mm}
+\begin{tightemize}
+\item Developing integrations with the Environmental Licensing System (SLA) using agent-based architectures.
+\item \textbf{Optimizing development workflows} by delegating complex coding tasks and function orchestration to AI agents, significantly increasing delivery velocity.
+\item Leveraging \textbf{GCP} and \textbf{Cloud Run} for deployment.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Capgemini (Client: Vivo)}
+\descript{| Senior Solutions Consultant (Level III)}
+\location{Jul 2025 – Mar 2026 | Remote}
+\begin{tightemize}
+\item Developed standardized API templates on \textbf{GCP (Cloud Run)} within the MLOps team.
+\item Led migration of legacy models to distributed environments using \textbf{PySpark} on \textbf{Databricks}.
+\item Structured benchmarks for \textbf{Observability} and \textbf{Continuous Training}.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{GATEWARE (Client: MBRF)}
+\descript{| ML Engineer \& Developer}
+\location{May 2025 – Dec 2025 | Remote / Brazil}
+\begin{tightemize}
+\item Designed and deployed a \textbf{production-ready RAG chatbot} using \textbf{LangChain} and \textbf{LangGraph}.
+\item Built a modular, containerized stack with \textbf{FastAPI}, \textbf{Redis}, and \textbf{MongoDB}.
+\item Applied SOLID principles and clear separation of responsibilities.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{IoT Analytics (Client: Ipiranga)}
+\descript{| Machine Learning Engineer}
+\location{Nov 2023 – May 2025 | Remote}
+\begin{tightemize}
+\item Maintained \textbf{PySpark} pipelines and refactored 7 legacy models using \textbf{CI/CD} and \textbf{Databricks}.
+\item Optimized Kedro pipelines using \textbf{Docker} and \textbf{Azure} services.
+\end{tightemize}
+\sectionsep
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\vspace{0pt}
+\section{Education}
+
+\runsubsection{Federal University of Santa Maria}
+\descript{| M.Sc. in Physics (Quantum Information Theory), 2021–2023}
+\descript{| B.Sc. in Physics, 2015–2021}
+
+\sectionsep
+\runsubsection{IoT Analytics}
+\descript{| Machine Learning Engineer}
+\location{Feb 2022 – Jun 2023 | Remote}
+\begin{tightemize}
+\item Trained \textbf{YOLOv5} for document field detection.
+\item Built churn pipelines using \textbf{AWS (S3, EC2, SageMaker)}.
+\item Deployed inference endpoints and managed resources in \textbf{SageMaker}.
+\end{tightemize}
+\sectionsep
+
+\section{Skills}
+\begin{tabularx}{\linewidth}
+\textbf{AI-Augmented Dev} & \textbf{Agentic Workflows, Prompt Engineering, Function Calling, Task Delegation} \\
+
+\textbf{LLMs \& Agents} & LangChain, LangGraph, Agno, Hugging Face, Qdrant, RAG, OpenAI, Gemini \\
+
+\textbf{ML / Data} & PySpark, Scikit-learn, XGBoost, MLflow, SageMaker, Kedro, Databricks \\
+
+\textbf{DevOps} & Docker, CI/CD, Makefile, Git, MinIO, DevContainers, IaC \\
+
+\textbf{Observability} & ElasticSearch, Prometheus, Grafana, OpenTelemetry, Kibana \\
+
+\textbf{Languages} & Python, SQL, Bash, Linux \\
+
+\textbf{Cloud \& Infra} & AWS (Bedrock, SageMaker), Azure, GCP, Microservices \\
+\end{tabularx}
+
+\section{Languages}
+English C1 \textbullet{} Português (Native)
+\sectionsep
+
+\end{minipage}
+\end{document}

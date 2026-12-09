@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer · Generative AI · MLOps**
 
-📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Resume](_eng/resume.html) · 🌐 [Portfolio site](_eng/index.html) · 🇧🇷 [Versão em português](README.pt-BR.md)
+📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Resume](_eng/resume.html) · 📐 [LaTeX sources](curriculo/) · 🌐 [Portfolio site](_eng/index.html) · 🇧🇷 [Versão em português](README.pt-BR.md)
 
 From **quantum physics research** (MSc — open quantum systems simulated with Qiskit, PennyLane and QuTiP) to **production-grade Generative AI platforms** for large enterprises (BRF, TOTVS, Ipiranga). I build the whole lifecycle: data ingestion, model training, RAG and multi-agent systems, containerized APIs, CI/CD and observability — on cloud and on the edge (Jetson Nano).
 
@@ -390,6 +390,16 @@ Compact view by category, then the full table.
 **68 repositories** (15 private) from 2021 to 2026 — 33 of them with local clones holding **421 commits**. Full survey with per-repo periods, commit counts, branches and pending work: [`historico-github.md`](historico-github.md) · [EN](_eng/github-history.md).
 
 Professional work also lives on **brf-sa** (GitHub), **TOTVS** and **ipiranga-datascience** (Azure DevOps), **TarsLabs** (Gitea) and GitLab — 20+ additional repos mapped in the survey.
+
+---
+
+## 📐 Resume — LaTeX sources
+
+The `.tex` sources and compiled PDFs live in [`curriculo/`](curriculo/). Current
+version: [`curriculo/tex/last.pdf`](curriculo/tex/last.pdf) (29 Sep 2026), built
+from `curriculo/tex/last.tex` with XeLaTeX (`make -C curriculo`). Includes the
+PT-BR variant, a short agent-focused variant, the long-form version and the
+previous snapshots.
 
 ---
 

@@ -1,0 +1,128 @@
+\documentclass[]{deedy-resume-reversed}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+
+% ---------- Compact layout ----------
+\renewcommand{\baselinestretch}{0.94}
+\small
+
+% ---------- Smaller sections ----------
+\titleformat{\section}
+  {\small\bfseries}
+  {}{0em}{}[\titlerule]
+
+\titlespacing{\section}{0pt}{4pt}{4pt}
+
+% ---------- Name ----------
+\renewcommand{\namesection}[2]{%
+  \begin{center}
+    \large \bfseries #1
+    \vspace{2pt}\\
+    \footnotesize #2
+  \end{center}
+  \vspace{-8pt}
+}
+
+% ---------- Custom commands ----------
+\newcommand{\tightitemize}{
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+}
+\newcommand{\endtightitemize}{
+\end{itemize}
+}
+
+\begin{document}
+
+\namesection{Vítor Vaz Schultz}{
+\href{mailto:vitorvazschultz@gmail.com}{vitorvazschultz@gmail.com} \,|\, 
+\href{tel:+5555996941986}{+55 55 996941986} \\
+\href{https://github.com/SchultzVV}{github.com/SchultzVV} \,|\, 
+\href{https://linkedin.com/in/vitor-vaz-schultz}{linkedin.com/in/vitor-vaz-schultz}
+}
+
+\begin{minipage}[t]{0.62\textwidth}
+
+% ---------- SUMMARY ----------
+\section{Resumo}
+Senior Machine Learning Engineer with MSc in Physics (Quantum Information Theory) and 5+ years of experience. Specialized in MLOps, CI/CD pipelines, and scalable AI systems across AWS, GCP, and Azure. Strong background in LLM systems, RAG pipelines, and agent-based architectures using LangChain and LangGraph.
+
+% ---------- STACK ----------
+\section{Stack Técnica}
+
+\textbf{Linguagens:} Python \textbullet{} SQL \textbullet{} Bash \\
+
+\textbf{Machine Learning:} PySpark \textbullet{} Scikit-learn \textbullet{} XGBoost \textbullet{} MLflow \textbullet{} Databricks \\
+
+\textbf{LLMs \& Agentes:} LangChain \textbullet{} LangGraph \textbullet{} Hugging Face \textbullet{} Qdrant \textbullet{} RAG \textbullet{} OpenAI API \textbullet{} Gemini \\
+
+\textbf{DevOps:} Docker \textbullet{} CI/CD \textbullet{} Git \textbullet{} Makefile \textbullet{} MinIO \\
+
+\textbf{Observabilidade:} ElasticSearch \textbullet{} Prometheus \textbullet{} Grafana \textbullet{} OpenTelemetry \\
+
+\textbf{Cloud:} AWS (S3, Lambda, SageMaker, Bedrock) \textbullet{} Azure \textbullet{} GCP \\
+
+\textbf{Visão Computacional:} YOLOv8 \textbullet{} OpenCV \\
+
+\textbf{Boas Práticas:} SOLID \textbullet{} Pytest \textbullet{} Mypy \textbullet{} Flake8
+
+% ---------- EXPERIENCE ----------
+\section{Experiência}
+
+\textbf{CWI Software} \hfill \textit{Mar 2026 – Presente} \\
+Senior Machine Learning Engineer
+\tightitemize
+\item Developing integrations with Environmental Licensing System (SLA) using agent-based architectures
+\item Deploying scalable services using GCP and Cloud Run
+\endtightitemize
+
+\textbf{Capgemini} \hfill \textit{Jul 2025 – Mar 2026} \\
+Senior Solutions Consultant
+\tightitemize
+\item Built standardized APIs and MLOps pipelines on GCP
+\item Migrated legacy models to distributed environments using PySpark and Databricks
+\item Designed observability and continuous training frameworks
+\endtightitemize
+
+\textbf{IoT Analytics} \hfill \textit{Nov 2023 – Mai 2025} \\
+Machine Learning Engineer
+\tightitemize
+\item Maintained PySpark pipelines and production ML systems
+\item Refactored legacy models into scalable, containerized services
+\endtightitemize
+
+\textbf{IoT Analytics} \hfill \textit{Fev 2022 – Jun 2023} \\
+Machine Learning Engineer
+\tightitemize
+\item Developed computer vision and forecasting models (YOLOv5, ARIMA, Prophet)
+\item Deployed ML endpoints using AWS SageMaker
+\endtightitemize
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.35\textwidth}
+
+% ---------- EDUCATION ----------
+\section{Formação}
+\textbf{UFSM} \\
+MSc Physics (Quantum Information) \\
+2019 – 2023 \\
+
+BSc Physics \\
+2015 – 2021
+
+% ---------- LANGUAGES ----------
+\section{Idiomas}
+English \textbullet{} Portuguese (Native)
+
+% ---------- PROFILE ----------
+\section{Perfil}
+Analytical \textbullet{} Proactive \textbullet{} Team player \\
+Strong problem-solving mindset
+
+\end{minipage}
+
+\end{document}
+

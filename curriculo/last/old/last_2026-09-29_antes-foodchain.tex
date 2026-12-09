@@ -1,0 +1,157 @@
+\documentclass[]{deedy-resume-reversed}
+\geometry{hmargin=1.25cm, vmargin=0.75cm} % margens (a classe já carrega geometry; \geometry reconfigura sem clash)
+\usepackage{fancyhdr}
+\usepackage{tabularx} % tabela de skills com colunas de largura controlada
+\pagestyle{fancy}
+\fancyhf{} % mantém o estilo como solicitado (sem rodapé extra)
+
+% --- Reduz tamanho do nome e contatos (visual compacto) ---
+\renewcommand{\namesection}[2]{%
+  \begin{center}
+    \Large \bfseries #1 % menor que Huge
+    \vspace{1pt}\\
+    \small #2 % contatos menores
+  \end{center}
+  \vspace{-10pt} % puxa o conteúdo para cima
+}
+
+% --- Espaçamento geral compacto ---
+\renewcommand{\baselinestretch}{0.93} % linhas mais próximas
+\small % reduz o tamanho do texto principal (ainda legível)
+\renewcommand{\sectionsep}{\vspace{4pt}} % espaço entre seções (renew: a classe já define 8pt)
+
+% reduz espaço entre runsubsection / descriptions
+\makeatletter
+\providecommand{\runsubsection}[1]{\vspace{2pt}\noindent\textbf{#1}}
+\providecommand{\descript}[1]{\hfill\textit{#1}\par\vspace{-2pt}}
+\makeatother
+
+\makeatletter
+\renewcommand{\section}[1]{%
+  \vspace{5pt}
+  {\fontsize{11}{13}\selectfont\bfseries\scshape #1}%
+  \par\vspace{2pt}
+}
+\usepackage[normalem]{ulem}
+
+\renewcommand{\subsection}[1]{%
+  \vspace{4pt}
+  {\fontsize{9.5}{11}\selectfont\bfseries\uline{#1}}%
+  \par\vspace{2pt}
+}
+
+\makeatother
+\renewcommand{\runsubsection}[1]{%
+  \vspace{2pt}
+  \noindent{\fontsize{11}{11}\selectfont\bfseries\underline{#1}}
+}
+\begin{document}
+
+\namesection{Vítor Vaz Schultz}{
+\href{mailto:vitorvazschultz@gmail.com}{vitorvazschultz@gmail.com} \,|\,
+\href{tel:+5555996941986}{+55 55 99694 1986} \\
+\href{https://github.com/SchultzVV}{github.com/SchultzVV} \,|\,
+\href{https://linkedin.com/in/vitor-vaz-schultz}{linkedin.com/in/vitor-vaz-schultz}
+}
+\begin{center}
+{\fontsize{11}{13}\selectfont\bfseries\scshape Summary}
+\end{center}
+Senior Machine Learning Engineer with a Master's degree in Physics (Quantum Information Theory) and over 5 years of experience delivering \textbf{GenAI in production}. Specialized in \textbf{LLMOps}, MLOps, CI/CD pipelines, and cloud-native architectures on \textbf{Azure, AWS, and GCP (Vertex AI, Gemini, Cloud Run)}. \textbf{Expert in AI-augmented software development, leveraging autonomous AI agents and LLMs to orchestrate complex coding tasks.} Strong focus on \textbf{LangChain, LangGraph, RAG pipelines, prompt engineering}, and observability stacks (\textbf{ElasticSearch, Prometheus, Grafana, OpenTelemetry}). Extensive experience building production-grade ML services with \textbf{Docker, FastAPI, and Databricks}, applying \textbf{SOLID} principles and clean architecture for maintainability and \textbf{cost-efficient LLM operations}.
+
+\vspace{0pt}
+\begin{minipage}[t]{0.48\textwidth}
+\vspace{0pt}
+
+\section{Professional Experience}
+
+\runsubsection{CWI Software}
+\descript{| Senior Machine Learning Engineer}
+\location{Mar 2026 – Present | Remote / São Leopoldo - RS}
+\begin{tightemize}
+\item Engineered multi-agent systems for State Environmental Licensing (\textbf{MG/ES}), containerized with \textbf{Docker} and deployed on \textbf{GCP Cloud Run} for automated document processing, conditional rule validation, and complex analysis.
+\item Developed an auditable, hallucination-free \textbf{custom retrieval pipeline (RAG)} indexing environmental laws and \textbf{SEMAD} decrees, adopted as the primary search engine across multiple platform features.
+\item Architected a deterministic \textbf{automated contract generation} engine using LLM reasoning, ensuring zero variance and exact reproduction across multi-round document generations.
+\item Built an \textbf{Agentic RAG} microservice leveraging \textbf{FastAPI}, \textbf{Docker}, \textbf{LlamaIndex}, \textbf{pgvector}, and \textbf{AWS Bedrock} (\textbf{Anthropic}) to automate internal procurement workflows and ticket routing.
+\item Spearheaded the end-to-end delivery of an enterprise \textbf{CLM (Contract Lifecycle Management)} platform, integrating AI backend APIs with a \textbf{React}/\textbf{TypeScript} interface using AI-assisted engineering (\textbf{Claude}).
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Capgemini (Client: Vivo)}
+\descript{| Senior Solutions Consultant (Level III)}
+\location{Jul 2025 – Mar 2026 | Remoto}
+\begin{tightemize}
+\item Developed standardized API templates on \textbf{GCP (Cloud Run)} within the MLOps team.
+\item Led migration of legacy models to distributed environments using \textbf{PySpark} on \textbf{Databricks}.
+\item Structured benchmarks for \textbf{Observability}, \textbf{Telemetry}, and \textbf{Continuous Training}.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{GATEWARE (Client: MBRF)}
+\descript{| ML Engineer \& Developer}
+\location{May 2025 – Dec 2025 | Remote / Brazil}
+\begin{tightemize}
+\item Designed and deployed a \textbf{production-ready RAG-based chatbot} using \textbf{LangChain}, \textbf{LangGraph}, \textbf{Agno}, \textbf{OpenAI}, and \textbf{Google Gemini}.
+\item Built a modular, containerized stack with \textbf{FastAPI}, \textbf{Redis}, \textbf{MongoDB} and Watson integrations.
+\item Developed RAG pipelines with monitoring via \textbf{ElasticSearch}, applying SOLID principles.
+\end{tightemize}
+\sectionsep
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\vspace{0pt}
+\section{Education}
+
+\runsubsection{Federal University of Santa Maria}
+
+\descript{| M.Sc. in Physics (Quantum Information Theory), 2021–2023}
+\descript{| B.Sc. in Physics, 2015–2021}
+
+\sectionsep
+\runsubsection{IoT Analytics (Client: Ipiranga)}
+\descript{| Machine Learning Engineer}
+\location{Nov 2023 – May 2025 | Remoto}
+\begin{tightemize}
+\item Maintained \textbf{PySpark} pipelines and converted notebooks into structured code following \textbf{SOLID}.
+\item Optimized Kedro pipelines using \textbf{Docker} and \textbf{Azure} services.
+\item Refactored and productionized 7 legacy models with \textbf{PySpark}, \textbf{CI/CD}, and \textbf{Databricks}.
+\end{tightemize}
+\sectionsep
+\runsubsection{IoT Analytics}
+\descript{| Machine Learning Engineer}
+\location{Fev 2022 – Jun 2023 | Remoto}
+\begin{tightemize}
+\item Trained \textbf{YOLOv5} for document field detection (CNH, RG, CPF).
+\item Built churn and forecasting models (\textbf{Prophet}, \textbf{ARIMA}) on \textbf{AWS (S3, EC2, SageMaker)}, deploying inference endpoints.
+\end{tightemize}
+\sectionsep
+\runsubsection{GETTER - Amplified Industry}
+\descript{| Computer Vision and Machine Learning Engineer}
+\location{Oct 2021 – Feb 2022 | Remote}
+\begin{tightemize}
+\item Designed computer vision algorithms and pipelines for Industry 4.0 using \textbf{PyTorch} and \textbf{OpenCV}.
+\end{tightemize}
+\sectionsep
+\section{Skills}
+
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}X@{}}
+AI-Augmented Dev & Agentic Workflows, Prompt Engineering, Function Calling \\[1pt]
+GenAI \& LLMOps & Vertex AI, Gemini, Cloud Run, RAG, AI Agents, Cost Optimization \\[1pt]
+LLMs \& Agents & LangChain, LangGraph, Agno, Hugging Face, Qdrant, OpenAI, Gemini \\[1pt]
+Languages & Python, TypeScript, SQL, Bash, Linux \\[1pt]
+Frontend \& APIs & React, TypeScript, FastAPI, REST APIs \\[1pt]
+ML / Data & PySpark, Scikit-learn, XGBoost, MLflow, SageMaker, Kedro, Databricks \\[1pt]
+DevOps & Docker, CI/CD, Git, Makefile, MinIO, IaC \\[1pt]
+Observability & ElasticSearch, Prometheus, Grafana, OpenTelemetry, Kibana \\[1pt]
+Computer Vision & YOLOv8, OpenCV, DeepFace, MQTT \\[1pt]
+Cloud \& Infra & AWS (Bedrock, SageMaker, Lambda, S3), Azure, GCP (Vertex AI, Cloud Run), Microservices \\
+\end{tabularx}
+
+\section{Idiomas}
+English C1 \textbullet{} Português (nativo)
+\sectionsep
+
+
+\end{minipage}
+\end{document}
