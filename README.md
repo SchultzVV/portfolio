@@ -4,7 +4,12 @@
 
 📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Resume (PDF)](curriculo/tex/last.pdf) · 📐 [LaTeX sources](curriculo/) · 🌐 [Portfolio site](_eng/index.html) · 🇧🇷 [Versão em português](README.pt-BR.md)
 
-From **quantum physics research** (MSc — open quantum systems simulated with Qiskit and PennyLane) to **production-grade Generative AI platforms** for large enterprises (BRF, TOTVS, Ipiranga). I build the whole lifecycle: data ingestion, model training, RAG and multi-agent systems, containerized APIs, CI/CD and observability — on cloud and on the edge (Jetson Nano).
+I am a physicist who became a machine learning engineer. I have been building **production ML systems since 2021**, and today I work mostly on **GenAI in production**: RAG, multi-agent systems and LLMOps on GCP, AWS and Azure.
+
+- **Physics and quantum information (2015–2023).** B.Sc. and M.Sc. in Physics at UFSM. My M.Sc. dissertation simulated quantum channels with variational quantum state preparation, using Qiskit, PennyLane and PyTorch.
+- **Computer vision (2021–2022).** I started in industry during the M.Sc., building computer vision pipelines for Industry 4.0 with PyTorch and OpenCV, then training YOLOv5 models to detect fields in ID documents.
+- **Data science and MLOps (2022–2025).** Churn and forecasting models on AWS (SageMaker), then PySpark and Kedro pipelines on Databricks and Azure, where I refactored and productionized 7 legacy models with CI/CD.
+- **GenAI in production (2025–now).** A RAG chatbot serving around 150 concurrent users on Azure, MLOps templates and Databricks migrations on GCP, a contract lifecycle platform with agentic RAG microservices, and now multi-agent document processing and source-grounded RAG for environmental licensing.
 
 Everything below was extracted from the **real code history**: a full scan of this machine (6,818 Python files, 165 Dockerfiles, 150 compose files, 254 dependency manifests, 107 projects) cross-referenced with the GitHub API (68 repositories, 2021–2026).
 
@@ -395,15 +400,19 @@ Professional work also lives on **brf-sa** (GitHub), **TOTVS** and **ipiranga-da
 
 ## 📐 Resume — LaTeX sources
 
-The `.tex` sources and compiled PDFs live in [`curriculo/`](curriculo/). Current
-version: [`curriculo/tex/last.pdf`](curriculo/tex/last.pdf) (9 Dec 2026) —
-*Senior Machine Learning Engineer | M.Sc. in Quantum Information Theory*: the
-M.Sc. dissertation (simulation of quantum channels with variational quantum
-state preparation) and the quantum stack (Qiskit, PennyLane + PyTorch) now lead,
-ahead of the professional experience. Source: `curriculo/tex/last.tex`
-(XeLaTeX, `make -C curriculo`). The folder also keeps the previous GenAI-focused
-version (`last_foodchain`), the PT-BR variant, a short agent-focused variant,
-the long-form version and older snapshots.
+The `.tex` sources and compiled PDFs live in [`curriculo/`](curriculo/). Two
+current versions (9 Dec 2026):
+
+- [`curriculo/tex/last.pdf`](curriculo/tex/last.pdf): the main resume, focused
+  on ML/software engineering (GenAI, LLMOps, MLOps, Kubernetes on AKS).
+- [`curriculo/tex/last_quantum_information.pdf`](curriculo/tex/last_quantum_information.pdf):
+  the Quantum ML variant, *Senior Machine Learning Engineer | M.Sc. in Quantum
+  Information Theory*, where the dissertation and the quantum stack (Qiskit,
+  PennyLane + PyTorch) lead.
+
+Sources are the matching `.tex` files (XeLaTeX, `make -C curriculo`). The folder
+also keeps the PT-BR variant, a short agent-focused variant, the long-form
+version and older snapshots.
 
 ---
 

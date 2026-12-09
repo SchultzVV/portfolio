@@ -5,22 +5,18 @@ na máquina local (`~/Documents/curriculos`), sem reorganização.
 
 ## Qual arquivo é o atual
 
-**`tex/last.tex`** → **`tex/last.pdf`** (09/12/2026). É o PDF para o qual os
-READMEs do portfólio apontam.
+Há duas versões atuais, ambas de 09/12/2026:
 
-Versão com foco em **Quantum ML**: título "Senior Machine Learning Engineer |
-M.Sc. in Quantum Information Theory", resumo reescrito em torno da dissertação
-e de ML híbrido clássico-quântico, Education em largura total antes das
-experiências, linha "Quantum Computing" nas skills e PyTorch explícito.
-A versão anterior (GenAI/LLMOps, 29/09/2026) continua em `tex/last_foodchain.tex`
-/ `tex/last_foodchain.pdf`.
+| Arquivo | Foco |
+|---|---|
+| **`tex/last.tex`** → **`tex/last.pdf`** | principal, engenharia de ML/software (GenAI, LLMOps, MLOps). É o PDF para o qual os READMEs do portfólio apontam. CWI Software como primeira experiência, com o bullet de infraestrutura em Kubernetes (AKS). |
+| **`tex/last_quantum_information.tex`** → **`tex/last_quantum_information.pdf`** | variante Quantum ML: título com "M.Sc. in Quantum Information Theory", resumo em torno da dissertação, Education em largura total antes das experiências, linha "Quantum Computing" nas skills e PyTorch explícito. |
 
-> ⚠️ O `tex/last.pdf` de 09/12/2026 **não saiu do XeLaTeX**: a máquina não tinha
-> TeX instalado, então foi renderizado pelo Chrome headless a partir de um
-> espelho HTML do conteúdo de `last.tex` (mesma fonte Lato, 1 página). O
-> `last.tex` novo ainda **não foi compilado** — ao rodar `make`, conferir se
-> continua cabendo em 1 página (o bloco Education em largura total empurra as
-> duas colunas para baixo) e ajustar espaçamento se precisar.
+> ⚠️ Os dois PDFs de 09/12/2026 **não saíram do XeLaTeX**: a máquina não tinha
+> TeX instalado, então foram renderizados pelo Chrome headless a partir de um
+> espelho HTML do conteúdo de cada `.tex` (mesma fonte Lato, 1 página). Os dois
+> `.tex` ainda **não foram compilados** — ao rodar `make`, conferir se continuam
+> cabendo em 1 página e ajustar espaçamento se precisar.
 
 ## Linhagem das versões
 
@@ -29,13 +25,15 @@ A versão anterior (GenAI/LLMOps, 29/09/2026) continua em `tex/last_foodchain.te
 | 03/08/2026 | `new/newme(2026-08-03).tex` | base; TOTVS e CWI (Client: Xertica) como "Presente", texto em PT/EN misturado |
 | 29/09/2026 | `last/old/last_2026-09-29_antes-foodchain.tex` | CWI expandida com 5 bullets (CLM, RAG, Agentic RAG com LlamaIndex/pgvector/Bedrock) |
 | 29/09/2026 | `tex/last_foodchain.tex` | ABC Technology/Find4You separada da CWI; CWI reduzida a 2 bullets; GATEWARE ganha bullet de Azure/150 usuários; dissertação no Education |
-| 09/12/2026 | **`tex/last.tex`** ← **atual** | foco Quantum ML: título com M.Sc., resumo novo, Education em destaque, skills de quântica + PyTorch, linhas de skills consolidadas |
+| 09/12/2026 | **`tex/last_quantum_information.tex`** ← **atual (variante quantum)** | foco Quantum ML: título com M.Sc., resumo novo, Education em destaque, skills de quântica + PyTorch, linhas de skills consolidadas, CWI primeiro |
+| 09/12/2026 | **`tex/last.tex`** ← **atual (principal)** | parte do `last_foodchain.tex`: CWI Software primeiro, bullet de Kubernetes (AKS) na CWI, Kubernetes no resumo e nas skills |
 
 ## Pastas
 
 | Caminho | Conteúdo |
 |---|---|
-| `tex/last.tex`, `tex/last.pdf` | versão atual |
+| `tex/last.tex`, `tex/last.pdf` | versão atual (principal) |
+| `tex/last_quantum_information.tex`, `.pdf` | versão atual (variante Quantum ML) |
 | `tex/Vitor_Vaz_Schultz_Senior_ML_Engineer/` | classe `.cls`, fontes Lato/Raleway e variantes do CV |
 | `last/` | último PDF gerado + `last/old/` com versões anteriores |
 | `new/` | snapshot de 03/08/2026 |
@@ -60,6 +58,7 @@ Precisa de **XeLaTeX** (a classe usa `fontspec`; não compila com `pdflatex`).
 
 ```bash
 make           # compila tex/last.tex -> tex/last.pdf
+make MAIN=last_quantum_information   # compila a variante Quantum ML
 make clean     # remove auxiliares
 ```
 
@@ -77,7 +76,7 @@ xelatex -output-directory=. last.tex
 Mantidas de propósito (cópias byte a byte, ~46 KB cada):
 
 - `tex/last.pdf` ≡ `last/Vitor_Vaz_Schultz_Senior_ML_Engineer_last.pdf` (cópia com nome bom para anexar)
-- `tex/last_foodchain.tex` / `.pdf` deixaram de ser cópia do `last` em 09/12/2026: agora são a versão anterior
+- `tex/last_foodchain.tex` / `.pdf` deixaram de ser cópia do `last` em 09/12/2026: são a versão de 29/09/2026
 - `tex/Vitor_Vaz_Schultz_Senior_ML_Engineer/newme(last).tex` ≡ `last/old/newme(last).tex`
 
 ## Pendências no conteúdo

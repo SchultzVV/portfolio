@@ -4,7 +4,12 @@
 
 📧 [xultezz@gmail.com](mailto:xultezz@gmail.com) · 🐙 [github.com/schultzvv](https://github.com/schultzvv) · 📄 [Currículo (PDF)](curriculo/tex/last.pdf) · 📐 [Fontes LaTeX](curriculo/) · 🌐 [Site do portfólio](index.html) · 🇺🇸 [English version](README.md)
 
-Da **pesquisa em física quântica** (mestrado — sistemas quânticos abertos simulados com Qiskit e PennyLane) às **plataformas de IA Generativa em produção** para grandes empresas (BRF, TOTVS, Ipiranga). Construo o ciclo completo: ingestão de dados, treino de modelos, sistemas RAG e multi-agente, APIs containerizadas, CI/CD e observabilidade — na nuvem e na borda (Jetson Nano).
+Sou um físico que virou engenheiro de machine learning. Construo **sistemas de ML em produção desde 2021** e hoje trabalho principalmente com **IA Generativa em produção**: RAG, sistemas multiagente e LLMOps em GCP, AWS e Azure.
+
+- **Física e informação quântica (2015–2023).** Bacharelado e mestrado em Física na UFSM. Minha dissertação de mestrado simulou canais quânticos com preparação variacional de estados quânticos, usando Qiskit, PennyLane e PyTorch.
+- **Visão computacional (2021–2022).** Entrei na indústria durante o mestrado, construindo pipelines de visão computacional para Indústria 4.0 com PyTorch e OpenCV e depois treinando modelos YOLOv5 para detectar campos em documentos de identificação.
+- **Ciência de dados e MLOps (2022–2025).** Modelos de churn e previsão na AWS (SageMaker), depois pipelines PySpark e Kedro em Databricks e Azure, onde refatorei e coloquei em produção 7 modelos legados com CI/CD.
+- **IA Generativa em produção (2025–hoje).** Um chatbot RAG atendendo cerca de 150 usuários simultâneos na Azure, templates de MLOps e migrações para Databricks em GCP, uma plataforma de gestão de contratos com microsserviços de RAG agêntico e, agora, processamento de documentos com multiagentes e RAG com fontes rastreáveis para licenciamento ambiental.
 
 Tudo abaixo foi extraído do **histórico real de código**: varredura completa desta máquina (6.818 arquivos Python, 165 Dockerfiles, 150 compose, 254 manifestos de dependências, 107 projetos) cruzada com a API do GitHub (68 repositórios, 2021–2026).
 
